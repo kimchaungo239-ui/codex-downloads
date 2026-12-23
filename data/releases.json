@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:59:38.083Z",
+  "updated_at": "2026-12-23T22:30:53.233Z",
   "repos": [
     {
       "name": "ccx",
@@ -17,7 +17,7 @@
               "name": "ccx-darwin-amd64",
               "size": 34854352,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-darwin-amd64",
-              "download_count": 3943
+              "download_count": 3944
             },
             {
               "name": "ccx-darwin-amd64.sha256",
@@ -29,7 +29,7 @@
               "name": "ccx-darwin-arm64",
               "size": 32467936,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-darwin-arm64",
-              "download_count": 6105
+              "download_count": 6114
             },
             {
               "name": "ccx-darwin-arm64.sha256",
@@ -113,7 +113,7 @@
               "name": "CCX-Desktop-2.9.37-windows-amd64-setup.exe",
               "size": 21769456,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/CCX-Desktop-2.9.37-windows-amd64-setup.exe",
-              "download_count": 17195
+              "download_count": 17214
             },
             {
               "name": "CCX-Desktop-2.9.37-windows-amd64-setup.exe.sha256",
@@ -137,7 +137,7 @@
               "name": "CCX-Desktop-2.9.37-windows-arm64-setup.exe",
               "size": 20011736,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/CCX-Desktop-2.9.37-windows-arm64-setup.exe",
-              "download_count": 1892
+              "download_count": 1893
             },
             {
               "name": "CCX-Desktop-2.9.37-windows-arm64-setup.exe.sha256",
@@ -161,7 +161,7 @@
               "name": "ccx-linux-amd64",
               "size": 34013368,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-linux-amd64",
-              "download_count": 2244
+              "download_count": 2245
             },
             {
               "name": "ccx-linux-amd64.sha256",
@@ -173,7 +173,7 @@
               "name": "ccx-linux-arm64",
               "size": 31916216,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-linux-arm64",
-              "download_count": 1420
+              "download_count": 1421
             },
             {
               "name": "ccx-linux-arm64.sha256",
@@ -185,7 +185,7 @@
               "name": "ccx-windows-amd64.exe",
               "size": 34402656,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-windows-amd64.exe",
-              "download_count": 7357
+              "download_count": 7359
             },
             {
               "name": "ccx-windows-amd64.exe.sha256",
@@ -197,7 +197,7 @@
               "name": "ccx-windows-arm64.exe",
               "size": 31876448,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/ccx-windows-arm64.exe",
-              "download_count": 3479
+              "download_count": 3480
             },
             {
               "name": "ccx-windows-arm64.exe.sha256",
@@ -209,37 +209,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-linux.txt",
-              "download_count": 365
+              "download_count": 366
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10231,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-linux.txt.sigstore.json",
-              "download_count": 201
+              "download_count": 202
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-macos.txt",
-              "download_count": 513
+              "download_count": 514
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10321,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-macos.txt.sigstore.json",
-              "download_count": 219
+              "download_count": 220
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-windows.txt",
-              "download_count": 449
+              "download_count": 450
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10274,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/checksums-windows.txt.sigstore.json",
-              "download_count": 202
+              "download_count": 203
             }
           ]
         },
@@ -445,37 +445,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-linux.txt",
-              "download_count": 38
+              "download_count": 39
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10090,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-linux.txt.sigstore.json",
-              "download_count": 20
+              "download_count": 21
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-macos.txt",
-              "download_count": 56
+              "download_count": 57
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10227,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-macos.txt.sigstore.json",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-windows.txt",
-              "download_count": 31
+              "download_count": 32
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10223,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.36/checksums-windows.txt.sigstore.json",
-              "download_count": 14
+              "download_count": 15
             }
           ]
         },
@@ -681,37 +681,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-linux.txt",
-              "download_count": 31
+              "download_count": 32
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10039,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-macos.txt",
-              "download_count": 40
+              "download_count": 41
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10227,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-macos.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-windows.txt",
-              "download_count": 32
+              "download_count": 33
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10270,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.34/checksums-windows.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             }
           ]
         },
@@ -917,37 +917,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-linux.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10129,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-macos.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10368,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-macos.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-windows.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10368,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.32/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -1153,37 +1153,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-linux.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10180,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-linux.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-macos.txt",
-              "download_count": 28
+              "download_count": 29
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10137,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-macos.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-windows.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10180,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.29/checksums-windows.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             }
           ]
         },
@@ -1389,37 +1389,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-linux.txt",
-              "download_count": 14
+              "download_count": 15
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9988,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-linux.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-macos.txt",
-              "download_count": 20
+              "download_count": 21
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10137,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-macos.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-windows.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10082,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.28/checksums-windows.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             }
           ]
         },
@@ -1625,37 +1625,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-linux.txt",
-              "download_count": 14
+              "download_count": 15
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-linux.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-macos.txt",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10188,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-macos.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-windows.txt",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9945,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.27/checksums-windows.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             }
           ]
         },
@@ -1861,37 +1861,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-linux.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10239,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-linux.txt.sigstore.json",
-              "download_count": 6
+              "download_count": 7
             },
             {
               "name": "checksums-macos.txt",
               "size": 568,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-macos.txt",
-              "download_count": 17
+              "download_count": 18
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10094,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-macos.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-windows.txt",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10329,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.26/checksums-windows.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             }
           ]
         },
@@ -2073,37 +2073,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-linux.txt",
-              "download_count": 69
+              "download_count": 70
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-linux.txt.sigstore.json",
-              "download_count": 50
+              "download_count": 51
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-macos.txt",
-              "download_count": 81
+              "download_count": 82
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10278,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-macos.txt.sigstore.json",
-              "download_count": 54
+              "download_count": 55
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-windows.txt",
-              "download_count": 82
+              "download_count": 83
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.20/checksums-windows.txt.sigstore.json",
-              "download_count": 51
+              "download_count": 52
             }
           ]
         },
@@ -2285,37 +2285,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-linux.txt",
-              "download_count": 121
+              "download_count": 122
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10270,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-linux.txt.sigstore.json",
-              "download_count": 63
+              "download_count": 64
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-macos.txt",
-              "download_count": 131
+              "download_count": 132
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10141,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-macos.txt.sigstore.json",
-              "download_count": 74
+              "download_count": 75
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-windows.txt",
-              "download_count": 130
+              "download_count": 131
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10176,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.16/checksums-windows.txt.sigstore.json",
-              "download_count": 69
+              "download_count": 70
             }
           ]
         },
@@ -2497,37 +2497,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-linux.txt",
-              "download_count": 75
+              "download_count": 76
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10141,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-linux.txt.sigstore.json",
-              "download_count": 66
+              "download_count": 67
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-macos.txt",
-              "download_count": 78
+              "download_count": 79
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10223,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-macos.txt.sigstore.json",
-              "download_count": 68
+              "download_count": 69
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-windows.txt",
-              "download_count": 76
+              "download_count": 77
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10239,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.14/checksums-windows.txt.sigstore.json",
-              "download_count": 68
+              "download_count": 69
             }
           ]
         },
@@ -2691,7 +2691,7 @@
               "name": "ccx-windows-amd64.exe.sha256",
               "size": 65,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/ccx-windows-amd64.exe.sha256",
-              "download_count": 102
+              "download_count": 105
             },
             {
               "name": "ccx-windows-arm64.exe",
@@ -2709,37 +2709,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-linux.txt",
-              "download_count": 53
+              "download_count": 54
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10031,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-linux.txt.sigstore.json",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-macos.txt",
-              "download_count": 59
+              "download_count": 60
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9988,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-macos.txt.sigstore.json",
-              "download_count": 28
+              "download_count": 29
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-windows.txt",
-              "download_count": 59
+              "download_count": 60
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10223,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.11/checksums-windows.txt.sigstore.json",
-              "download_count": 26
+              "download_count": 27
             }
           ]
         },
@@ -2849,25 +2849,25 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.8/checksums-linux.txt",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9776,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.8/checksums-linux.txt.sigstore.json",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.8/checksums-macos.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10058,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.8/checksums-macos.txt.sigstore.json",
-              "download_count": 5
+              "download_count": 6
             }
           ]
         },
@@ -3049,37 +3049,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-linux.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10113,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-linux.txt.sigstore.json",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-macos.txt",
-              "download_count": 17
+              "download_count": 18
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10105,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-macos.txt.sigstore.json",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "checksums-windows.txt",
               "size": 604,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-windows.txt",
-              "download_count": 15
+              "download_count": 16
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10109,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.3/checksums-windows.txt.sigstore.json",
-              "download_count": 5
+              "download_count": 6
             }
           ]
         },
@@ -3171,7 +3171,7 @@
               "name": "CCX-Desktop-2.9.1-windows-amd64-setup.exe.sha256",
               "size": 65,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/CCX-Desktop-2.9.1-windows-amd64-setup.exe.sha256",
-              "download_count": 22
+              "download_count": 23
             },
             {
               "name": "CCX-Desktop-2.9.1-windows-amd64-store.msix",
@@ -3261,37 +3261,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-linux.txt",
-              "download_count": 20
+              "download_count": 21
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10207,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-linux.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-macos.txt",
-              "download_count": 27
+              "download_count": 28
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10113,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-macos.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "checksums-windows.txt",
               "size": 604,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-windows.txt",
-              "download_count": 25
+              "download_count": 26
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10152,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.1/checksums-windows.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             }
           ]
         },
@@ -3473,37 +3473,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-linux.txt",
-              "download_count": 120
+              "download_count": 121
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-macos.txt",
-              "download_count": 157
+              "download_count": 158
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10086,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-macos.txt.sigstore.json",
-              "download_count": 25
+              "download_count": 26
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-windows.txt",
-              "download_count": 147
+              "download_count": 148
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9988,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.26/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -3685,37 +3685,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-linux.txt",
-              "download_count": 236
+              "download_count": 237
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10176,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-linux.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-macos.txt",
-              "download_count": 316
+              "download_count": 317
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10317,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-macos.txt.sigstore.json",
-              "download_count": 50
+              "download_count": 51
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-windows.txt",
-              "download_count": 316
+              "download_count": 317
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10180,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.24/checksums-windows.txt.sigstore.json",
-              "download_count": 21
+              "download_count": 22
             }
           ]
         },
@@ -3897,37 +3897,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-linux.txt",
-              "download_count": 42
+              "download_count": 43
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10235,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-macos.txt",
-              "download_count": 47
+              "download_count": 48
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10227,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-macos.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-windows.txt",
-              "download_count": 48
+              "download_count": 49
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10188,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.23/checksums-windows.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             }
           ]
         },
@@ -4109,37 +4109,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-linux.txt",
-              "download_count": 23
+              "download_count": 24
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10415,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-linux.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-macos.txt",
-              "download_count": 37
+              "download_count": 38
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10325,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-macos.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-windows.txt",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10325,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.21/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -4321,37 +4321,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-linux.txt",
-              "download_count": 164
+              "download_count": 165
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10086,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-linux.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-macos.txt",
-              "download_count": 220
+              "download_count": 221
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10223,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-macos.txt.sigstore.json",
-              "download_count": 44
+              "download_count": 45
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-windows.txt",
-              "download_count": 237
+              "download_count": 238
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10235,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.20/checksums-windows.txt.sigstore.json",
-              "download_count": 28
+              "download_count": 29
             }
           ]
         },
@@ -4533,37 +4533,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-linux.txt",
-              "download_count": 141
+              "download_count": 142
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9992,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-linux.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-macos.txt",
-              "download_count": 178
+              "download_count": 179
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9941,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-macos.txt.sigstore.json",
-              "download_count": 22
+              "download_count": 23
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-windows.txt",
-              "download_count": 199
+              "download_count": 200
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.19/checksums-windows.txt.sigstore.json",
-              "download_count": 21
+              "download_count": 22
             }
           ]
         },
@@ -4745,37 +4745,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-linux.txt",
-              "download_count": 54
+              "download_count": 55
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10419,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-macos.txt",
-              "download_count": 60
+              "download_count": 61
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10231,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-macos.txt.sigstore.json",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-windows.txt",
-              "download_count": 78
+              "download_count": 79
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.17/checksums-windows.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             }
           ]
         },
@@ -4957,37 +4957,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-linux.txt",
-              "download_count": 22
+              "download_count": 23
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10129,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-macos.txt",
-              "download_count": 28
+              "download_count": 29
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10086,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-macos.txt.sigstore.json",
-              "download_count": 17
+              "download_count": 18
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-windows.txt",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10039,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.16/checksums-windows.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             }
           ]
         },
@@ -5163,43 +5163,43 @@
               "name": "ccx-windows-arm64.exe.sha256",
               "size": 65,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/ccx-windows-arm64.exe.sha256",
-              "download_count": 28
+              "download_count": 29
             },
             {
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-linux.txt",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10227,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-linux.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-macos.txt",
-              "download_count": 35
+              "download_count": 36
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10180,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-macos.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-windows.txt",
-              "download_count": 43
+              "download_count": 44
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9992,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.15/checksums-windows.txt.sigstore.json",
-              "download_count": 15
+              "download_count": 16
             }
           ]
         },
@@ -5381,37 +5381,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-linux.txt",
-              "download_count": 52
+              "download_count": 53
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10274,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-macos.txt",
-              "download_count": 56
+              "download_count": 57
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10427,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-macos.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-windows.txt",
-              "download_count": 58
+              "download_count": 59
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10278,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.14/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -5593,37 +5593,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-linux.txt",
-              "download_count": 24
+              "download_count": 25
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10184,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-linux.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-macos.txt",
-              "download_count": 27
+              "download_count": 28
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10133,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-macos.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-windows.txt",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10129,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.12/checksums-windows.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             }
           ]
         },
@@ -5805,37 +5805,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-linux.txt",
-              "download_count": 57
+              "download_count": 58
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10086,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-linux.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-macos.txt",
-              "download_count": 64
+              "download_count": 65
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10270,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-macos.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             },
             {
               "name": "checksums-windows.txt",
               "size": 608,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-windows.txt",
-              "download_count": 75
+              "download_count": 76
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10231,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.10/checksums-windows.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             }
           ]
         },
@@ -6017,37 +6017,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-linux.txt",
-              "download_count": 129
+              "download_count": 130
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10301,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-macos.txt",
-              "download_count": 144
+              "download_count": 145
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9921,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-macos.txt.sigstore.json",
-              "download_count": 18
+              "download_count": 19
             },
             {
               "name": "checksums-windows.txt",
               "size": 604,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-windows.txt",
-              "download_count": 172
+              "download_count": 173
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10293,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.9/checksums-windows.txt.sigstore.json",
-              "download_count": 15
+              "download_count": 16
             }
           ]
         },
@@ -6229,37 +6229,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-linux.txt",
-              "download_count": 86
+              "download_count": 87
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9787,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-macos.txt",
-              "download_count": 108
+              "download_count": 109
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9701,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-macos.txt.sigstore.json",
-              "download_count": 17
+              "download_count": 18
             },
             {
               "name": "checksums-windows.txt",
               "size": 604,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-windows.txt",
-              "download_count": 119
+              "download_count": 120
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9607,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.7/checksums-windows.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             }
           ]
         },
@@ -6417,37 +6417,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-linux.txt",
-              "download_count": 120
+              "download_count": 121
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9885,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-macos.txt",
-              "download_count": 150
+              "download_count": 151
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10120,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-macos.txt.sigstore.json",
-              "download_count": 33
+              "download_count": 34
             },
             {
               "name": "checksums-windows.txt",
               "size": 388,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-windows.txt",
-              "download_count": 175
+              "download_count": 176
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10030,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.4/checksums-windows.txt.sigstore.json",
-              "download_count": 16
+              "download_count": 17
             }
           ]
         },
@@ -6599,43 +6599,43 @@
               "name": "ccx-windows-arm64.exe.sha256",
               "size": 65,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/ccx-windows-arm64.exe.sha256",
-              "download_count": 21
+              "download_count": 22
             },
             {
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-linux.txt",
-              "download_count": 31
+              "download_count": 32
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10026,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-linux.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-macos.txt",
-              "download_count": 37
+              "download_count": 38
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9983,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-macos.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "checksums-windows.txt",
               "size": 388,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-windows.txt",
-              "download_count": 39
+              "download_count": 40
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9975,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.2/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -6793,37 +6793,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-linux.txt",
-              "download_count": 51
+              "download_count": 52
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10030,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-macos.txt",
-              "download_count": 60
+              "download_count": 61
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9842,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-macos.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "checksums-windows.txt",
               "size": 388,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-windows.txt",
-              "download_count": 67
+              "download_count": 68
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9928,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.1/checksums-windows.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             }
           ]
         },
@@ -6981,37 +6981,37 @@
               "name": "checksums-linux.txt",
               "size": 266,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-linux.txt",
-              "download_count": 39
+              "download_count": 40
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10081,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 364,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-macos.txt",
-              "download_count": 45
+              "download_count": 46
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9932,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-macos.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-windows.txt",
               "size": 388,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-windows.txt",
-              "download_count": 36
+              "download_count": 37
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9693,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.8.0/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -7169,37 +7169,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-linux.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9862,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-macos.txt",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9913,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-macos.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-windows.txt",
               "size": 390,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-windows.txt",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9811,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.30/checksums-windows.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             }
           ]
         },
@@ -7357,37 +7357,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-linux.txt",
-              "download_count": 715
+              "download_count": 716
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 10046,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-macos.txt",
-              "download_count": 760
+              "download_count": 761
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9956,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-macos.txt.sigstore.json",
-              "download_count": 32
+              "download_count": 33
             },
             {
               "name": "checksums-windows.txt",
               "size": 390,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-windows.txt",
-              "download_count": 757
+              "download_count": 758
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9913,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.28/checksums-windows.txt.sigstore.json",
-              "download_count": 13
+              "download_count": 14
             }
           ]
         },
@@ -7545,37 +7545,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-linux.txt",
-              "download_count": 47
+              "download_count": 48
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9862,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-macos.txt",
-              "download_count": 54
+              "download_count": 55
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 10003,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-macos.txt.sigstore.json",
-              "download_count": 12
+              "download_count": 13
             },
             {
               "name": "checksums-windows.txt",
               "size": 390,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-windows.txt",
-              "download_count": 55
+              "download_count": 56
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10050,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.27/checksums-windows.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             }
           ]
         },
@@ -7733,37 +7733,37 @@
               "name": "checksums-linux.txt",
               "size": 267,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-linux.txt",
-              "download_count": 36
+              "download_count": 37
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9486,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-linux.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-macos.txt",
               "size": 366,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-macos.txt",
-              "download_count": 41
+              "download_count": 42
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9803,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-macos.txt.sigstore.json",
-              "download_count": 7
+              "download_count": 8
             },
             {
               "name": "checksums-windows.txt",
               "size": 390,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-windows.txt",
-              "download_count": 51
+              "download_count": 52
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9768,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.25/checksums-windows.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             }
           ]
         },
@@ -7921,37 +7921,37 @@
               "name": "checksums-linux.txt",
               "size": 304,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-linux.txt",
-              "download_count": 22
+              "download_count": 23
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9858,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-linux.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-macos.txt",
               "size": 416,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-macos.txt",
-              "download_count": 24
+              "download_count": 25
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9952,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-macos.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             },
             {
               "name": "checksums-windows.txt",
               "size": 466,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-windows.txt",
-              "download_count": 31
+              "download_count": 32
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10085,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.24/checksums-windows.txt.sigstore.json",
-              "download_count": 11
+              "download_count": 12
             }
           ]
         },
@@ -8103,37 +8103,37 @@
               "name": "checksums-linux.txt",
               "size": 282,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-linux.txt",
-              "download_count": 29
+              "download_count": 30
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9811,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 394,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-macos.txt",
-              "download_count": 35
+              "download_count": 36
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9862,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-macos.txt.sigstore.json",
-              "download_count": 10
+              "download_count": 11
             },
             {
               "name": "checksums-windows.txt",
               "size": 297,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-windows.txt",
-              "download_count": 56
+              "download_count": 57
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 9952,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.19/checksums-windows.txt.sigstore.json",
-              "download_count": 17
+              "download_count": 18
             }
           ]
         },
@@ -8285,49 +8285,49 @@
               "name": "checksums-linux.txt",
               "size": 282,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-linux.txt",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "checksums-linux.txt.sigstore.json",
               "size": 9913,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-linux.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums-macos.txt",
               "size": 394,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-macos.txt",
-              "download_count": 20
+              "download_count": 21
             },
             {
               "name": "checksums-macos.txt.sigstore.json",
               "size": 9866,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-macos.txt.sigstore.json",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "checksums-windows.txt",
               "size": 297,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-windows.txt",
-              "download_count": 22
+              "download_count": 23
             },
             {
               "name": "checksums-windows.txt.sigstore.json",
               "size": 10046,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums-windows.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             },
             {
               "name": "checksums.txt",
               "size": 1091,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums.txt",
-              "download_count": 17
+              "download_count": 18
             },
             {
               "name": "checksums.txt.sigstore.json",
               "size": 10046,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.7.17/checksums.txt.sigstore.json",
-              "download_count": 8
+              "download_count": 9
             }
           ]
         },
@@ -8985,7 +8985,7 @@
               "name": "ccx-linux-amd64.sha256",
               "size": 65,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.6.99/ccx-linux-amd64.sha256",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "ccx-linux-arm64",
@@ -11695,139 +11695,139 @@
               "name": "CC-Switch-v4.0.61-Linux-arm64.AppImage",
               "size": 99060232,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.AppImage",
-              "download_count": 57
+              "download_count": 160
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-arm64.AppImage.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.AppImage.sig",
-              "download_count": 12
+              "download_count": 20
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-arm64.deb",
               "size": 22842196,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb",
-              "download_count": 47
+              "download_count": 146
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-arm64.deb.sig",
               "size": 436,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb.sig",
-              "download_count": 11
+              "download_count": 19
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-arm64.rpm",
               "size": 22847547,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.rpm",
-              "download_count": 16
+              "download_count": 31
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-arm64.rpm.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.rpm.sig",
-              "download_count": 11
+              "download_count": 21
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.AppImage",
               "size": 102001144,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.AppImage",
-              "download_count": 50
+              "download_count": 176
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.AppImage.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.AppImage.sig",
-              "download_count": 10
+              "download_count": 19
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.deb",
               "size": 23895766,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb",
-              "download_count": 72
+              "download_count": 225
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.deb.sig",
               "size": 436,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb.sig",
-              "download_count": 10
+              "download_count": 21
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.rpm",
               "size": 23902214,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.rpm",
-              "download_count": 20
+              "download_count": 40
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.rpm.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.rpm.sig",
-              "download_count": 7
+              "download_count": 16
             },
             {
               "name": "CC-Switch-v4.0.61-macOS.dmg",
               "size": 47619462,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.dmg",
-              "download_count": 2006
+              "download_count": 8866
             },
             {
               "name": "CC-Switch-v4.0.61-macOS.tar.gz",
               "size": 48983461,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.tar.gz",
-              "download_count": 65
+              "download_count": 121
             },
             {
               "name": "CC-Switch-v4.0.61-macOS.tar.gz.sig",
               "size": 428,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.tar.gz.sig",
-              "download_count": 6
+              "download_count": 15
             },
             {
               "name": "CC-Switch-v4.0.61-macOS.zip",
               "size": 47698949,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.zip",
-              "download_count": 33
+              "download_count": 56
             },
             {
               "name": "CC-Switch-v4.0.61-Windows-arm64-Portable.zip",
               "size": 22687973,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows-arm64-Portable.zip",
-              "download_count": 38
+              "download_count": 63
             },
             {
               "name": "CC-Switch-v4.0.61-Windows-arm64.msi",
               "size": 22679552,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows-arm64.msi",
-              "download_count": 122
+              "download_count": 297
             },
             {
               "name": "CC-Switch-v4.0.61-Windows-arm64.msi.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows-arm64.msi.sig",
-              "download_count": 12
+              "download_count": 25
             },
             {
               "name": "CC-Switch-v4.0.61-Windows-Portable.zip",
               "size": 23862504,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows-Portable.zip",
-              "download_count": 198
+              "download_count": 389
             },
             {
               "name": "CC-Switch-v4.0.61-Windows.msi",
               "size": 23699456,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows.msi",
-              "download_count": 740
+              "download_count": 1348
             },
             {
               "name": "CC-Switch-v4.0.61-Windows.msi.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows.msi.sig",
-              "download_count": 14
+              "download_count": 27
             },
             {
               "name": "latest.json",
               "size": 6026,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/latest.json",
-              "download_count": 1113
+              "download_count": 2431
             }
           ]
         },
@@ -11877,7 +11877,7 @@
               "name": "CC-Switch-v4.0.60-Linux-x86_64.AppImage",
               "size": 101886456,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.AppImage",
-              "download_count": 1357
+              "download_count": 1358
             },
             {
               "name": "CC-Switch-v4.0.60-Linux-x86_64.AppImage.sig",
@@ -11889,7 +11889,7 @@
               "name": "CC-Switch-v4.0.60-Linux-x86_64.deb",
               "size": 23766442,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.deb",
-              "download_count": 2999
+              "download_count": 3014
             },
             {
               "name": "CC-Switch-v4.0.60-Linux-x86_64.deb.sig",
@@ -11913,13 +11913,13 @@
               "name": "CC-Switch-v4.0.60-macOS.dmg",
               "size": 47365672,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.dmg",
-              "download_count": 65608
+              "download_count": 65771
             },
             {
               "name": "CC-Switch-v4.0.60-macOS.tar.gz",
               "size": 48713030,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.tar.gz",
-              "download_count": 1599
+              "download_count": 1600
             },
             {
               "name": "CC-Switch-v4.0.60-macOS.tar.gz.sig",
@@ -11931,49 +11931,49 @@
               "name": "CC-Switch-v4.0.60-macOS.zip",
               "size": 47444740,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.zip",
-              "download_count": 693
+              "download_count": 695
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
               "size": 22543248,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
-              "download_count": 1088
+              "download_count": 1092
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-arm64.msi",
               "size": 22544384,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64.msi",
-              "download_count": 2984
+              "download_count": 2987
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-arm64.msi.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64.msi.sig",
-              "download_count": 138
+              "download_count": 139
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-Portable.zip",
               "size": 23724175,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-Portable.zip",
-              "download_count": 6456
+              "download_count": 6470
             },
             {
               "name": "CC-Switch-v4.0.60-Windows.msi",
               "size": 23568384,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows.msi",
-              "download_count": 20230
+              "download_count": 20253
             },
             {
               "name": "CC-Switch-v4.0.60-Windows.msi.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows.msi.sig",
-              "download_count": 383
+              "download_count": 384
             },
             {
               "name": "latest.json",
               "size": 6026,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/latest.json",
-              "download_count": 40705
+              "download_count": 40706
             }
           ]
         },
@@ -12023,7 +12023,7 @@
               "name": "CC-Switch-v4.0.59-Linux-x86_64.AppImage",
               "size": 101853688,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-x86_64.AppImage",
-              "download_count": 1527
+              "download_count": 1530
             },
             {
               "name": "CC-Switch-v4.0.59-Linux-x86_64.AppImage.sig",
@@ -12059,7 +12059,7 @@
               "name": "CC-Switch-v4.0.59-macOS.dmg",
               "size": 47199468,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.dmg",
-              "download_count": 66617
+              "download_count": 66620
             },
             {
               "name": "CC-Switch-v4.0.59-macOS.tar.gz",
@@ -12089,7 +12089,7 @@
               "name": "CC-Switch-v4.0.59-Windows-arm64.msi",
               "size": 22478848,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows-arm64.msi",
-              "download_count": 3060
+              "download_count": 3063
             },
             {
               "name": "CC-Switch-v4.0.59-Windows-arm64.msi.sig",
@@ -12107,7 +12107,7 @@
               "name": "CC-Switch-v4.0.59-Windows.msi",
               "size": 23453696,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows.msi",
-              "download_count": 19599
+              "download_count": 19648
             },
             {
               "name": "CC-Switch-v4.0.59-Windows.msi.sig",
@@ -12145,7 +12145,7 @@
               "name": "CC-Switch-v4.0.58-Linux-arm64.deb",
               "size": 22639806,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Linux-arm64.deb",
-              "download_count": 605
+              "download_count": 606
             },
             {
               "name": "CC-Switch-v4.0.58-Linux-arm64.deb.sig",
@@ -12181,7 +12181,7 @@
               "name": "CC-Switch-v4.0.58-Linux-x86_64.deb",
               "size": 23675204,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Linux-x86_64.deb",
-              "download_count": 1498
+              "download_count": 1499
             },
             {
               "name": "CC-Switch-v4.0.58-Linux-x86_64.deb.sig",
@@ -12205,13 +12205,13 @@
               "name": "CC-Switch-v4.0.58-macOS.dmg",
               "size": 47165010,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.dmg",
-              "download_count": 30972
+              "download_count": 30993
             },
             {
               "name": "CC-Switch-v4.0.58-macOS.tar.gz",
               "size": 48509739,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.tar.gz",
-              "download_count": 666
+              "download_count": 667
             },
             {
               "name": "CC-Switch-v4.0.58-macOS.tar.gz.sig",
@@ -12223,19 +12223,19 @@
               "name": "CC-Switch-v4.0.58-macOS.zip",
               "size": 47251099,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.zip",
-              "download_count": 270
+              "download_count": 271
             },
             {
               "name": "CC-Switch-v4.0.58-Windows-arm64-Portable.zip",
               "size": 22445207,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Windows-arm64-Portable.zip",
-              "download_count": 468
+              "download_count": 469
             },
             {
               "name": "CC-Switch-v4.0.58-Windows-arm64.msi",
               "size": 22450176,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Windows-arm64.msi",
-              "download_count": 1450
+              "download_count": 1451
             },
             {
               "name": "CC-Switch-v4.0.58-Windows-arm64.msi.sig",
@@ -12247,13 +12247,13 @@
               "name": "CC-Switch-v4.0.58-Windows-Portable.zip",
               "size": 23620133,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Windows-Portable.zip",
-              "download_count": 2932
+              "download_count": 2933
             },
             {
               "name": "CC-Switch-v4.0.58-Windows.msi",
               "size": 23465984,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Windows.msi",
-              "download_count": 8655
+              "download_count": 8657
             },
             {
               "name": "CC-Switch-v4.0.58-Windows.msi.sig",
@@ -12351,7 +12351,7 @@
               "name": "CC-Switch-v4.0.57-macOS.dmg",
               "size": 46897893,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.57/CC-Switch-v4.0.57-macOS.dmg",
-              "download_count": 34609
+              "download_count": 34610
             },
             {
               "name": "CC-Switch-v4.0.57-macOS.tar.gz",
@@ -12399,7 +12399,7 @@
               "name": "CC-Switch-v4.0.57-Windows.msi",
               "size": 23248896,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.57/CC-Switch-v4.0.57-Windows.msi",
-              "download_count": 11391
+              "download_count": 11393
             },
             {
               "name": "CC-Switch-v4.0.57-Windows.msi.sig",
@@ -12497,7 +12497,7 @@
               "name": "CC-Switch-v4.0.56-macOS.dmg",
               "size": 46751804,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.dmg",
-              "download_count": 65975
+              "download_count": 65976
             },
             {
               "name": "CC-Switch-v4.0.56-macOS.tar.gz",
@@ -12539,7 +12539,7 @@
               "name": "CC-Switch-v4.0.56-Windows-Portable.zip",
               "size": 23373806,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows-Portable.zip",
-              "download_count": 7308
+              "download_count": 7309
             },
             {
               "name": "CC-Switch-v4.0.56-Windows.msi",
@@ -12571,7 +12571,7 @@
               "name": "CC-Switch-v4.0.55-Linux-arm64.AppImage",
               "size": 98494984,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.AppImage",
-              "download_count": 5067
+              "download_count": 5166
             },
             {
               "name": "CC-Switch-v4.0.55-Linux-arm64.AppImage.sig",
@@ -12583,7 +12583,7 @@
               "name": "CC-Switch-v4.0.55-Linux-arm64.deb",
               "size": 22192736,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.deb",
-              "download_count": 4656
+              "download_count": 4752
             },
             {
               "name": "CC-Switch-v4.0.55-Linux-arm64.deb.sig",
@@ -12607,7 +12607,7 @@
               "name": "CC-Switch-v4.0.55-Linux-x86_64.AppImage",
               "size": 101370360,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.AppImage",
-              "download_count": 4556
+              "download_count": 4646
             },
             {
               "name": "CC-Switch-v4.0.55-Linux-x86_64.AppImage.sig",
@@ -12619,7 +12619,7 @@
               "name": "CC-Switch-v4.0.55-Linux-x86_64.deb",
               "size": 23181002,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.deb",
-              "download_count": 5359
+              "download_count": 5440
             },
             {
               "name": "CC-Switch-v4.0.55-Linux-x86_64.deb.sig",
@@ -12643,7 +12643,7 @@
               "name": "CC-Switch-v4.0.55-macOS.dmg",
               "size": 46189911,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.dmg",
-              "download_count": 37934
+              "download_count": 38026
             },
             {
               "name": "CC-Switch-v4.0.55-macOS.tar.gz",
@@ -12673,7 +12673,7 @@
               "name": "CC-Switch-v4.0.55-Windows-arm64.msi",
               "size": 21958656,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows-arm64.msi",
-              "download_count": 5125
+              "download_count": 5208
             },
             {
               "name": "CC-Switch-v4.0.55-Windows-arm64.msi.sig",
@@ -12691,19 +12691,19 @@
               "name": "CC-Switch-v4.0.55-Windows.msi",
               "size": 22933504,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows.msi",
-              "download_count": 17264
+              "download_count": 17362
             },
             {
               "name": "CC-Switch-v4.0.55-Windows.msi.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows.msi.sig",
-              "download_count": 221
+              "download_count": 222
             },
             {
               "name": "latest.json",
               "size": 6026,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/latest.json",
-              "download_count": 22293
+              "download_count": 22294
             }
           ]
         },
@@ -12789,7 +12789,7 @@
               "name": "CC-Switch-v4.0.54-macOS.dmg",
               "size": 46172021,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.54/CC-Switch-v4.0.54-macOS.dmg",
-              "download_count": 34456
+              "download_count": 34457
             },
             {
               "name": "CC-Switch-v4.0.54-macOS.tar.gz",
@@ -12935,7 +12935,7 @@
               "name": "CC-Switch-v4.0.53-macOS.dmg",
               "size": 46096611,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.dmg",
-              "download_count": 30720
+              "download_count": 30721
             },
             {
               "name": "CC-Switch-v4.0.53-macOS.tar.gz",
@@ -13057,7 +13057,7 @@
               "name": "CC-Switch-v4.0.52-Linux-x86_64.deb",
               "size": 22947348,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.deb",
-              "download_count": 5962
+              "download_count": 5963
             },
             {
               "name": "CC-Switch-v4.0.52-Linux-x86_64.deb.sig",
@@ -13105,13 +13105,13 @@
               "name": "CC-Switch-v4.0.52-Windows-arm64-Portable.zip",
               "size": 21677443,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64-Portable.zip",
-              "download_count": 783
+              "download_count": 784
             },
             {
               "name": "CC-Switch-v4.0.52-Windows-arm64.msi",
               "size": 21716992,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64.msi",
-              "download_count": 5299
+              "download_count": 5300
             },
             {
               "name": "CC-Switch-v4.0.52-Windows-arm64.msi.sig",
@@ -13129,7 +13129,7 @@
               "name": "CC-Switch-v4.0.52-Windows.msi",
               "size": 22691840,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows.msi",
-              "download_count": 23749
+              "download_count": 23760
             },
             {
               "name": "CC-Switch-v4.0.52-Windows.msi.sig",
@@ -13421,7 +13421,7 @@
               "name": "CC-Switch-v4.0.50-Windows.msi",
               "size": 22425600,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-Windows.msi",
-              "download_count": 9036
+              "download_count": 9037
             },
             {
               "name": "CC-Switch-v4.0.50-Windows.msi.sig",
@@ -13519,7 +13519,7 @@
               "name": "CC-Switch-v4.0.49-macOS.dmg",
               "size": 45209411,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.49/CC-Switch-v4.0.49-macOS.dmg",
-              "download_count": 39902
+              "download_count": 39905
             },
             {
               "name": "CC-Switch-v4.0.49-macOS.tar.gz",
@@ -14785,7 +14785,7 @@
               "name": "CC-Switch-v4.0.40-Linux-arm64.rpm",
               "size": 20315093,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.40/CC-Switch-v4.0.40-Linux-arm64.rpm",
-              "download_count": 142
+              "download_count": 143
             },
             {
               "name": "CC-Switch-v4.0.40-Linux-arm64.rpm.sig",
@@ -15795,7 +15795,7 @@
               "name": "CC-Switch-v4.0.33-Linux-arm64.deb",
               "size": 19937886,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.33/CC-Switch-v4.0.33-Linux-arm64.deb",
-              "download_count": 388
+              "download_count": 389
             },
             {
               "name": "CC-Switch-v4.0.33-Linux-arm64.deb.sig",
@@ -15885,7 +15885,7 @@
               "name": "CC-Switch-v4.0.33-Windows-arm64.msi",
               "size": 19820544,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.33/CC-Switch-v4.0.33-Windows-arm64.msi",
-              "download_count": 1368
+              "download_count": 1369
             },
             {
               "name": "CC-Switch-v4.0.33-Windows-arm64.msi.sig",
@@ -16779,7 +16779,7 @@
               "name": "CC-Switch-v4.0.27-Windows.msi",
               "size": 19726336,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.27/CC-Switch-v4.0.27-Windows.msi",
-              "download_count": 11591
+              "download_count": 11597
             },
             {
               "name": "CC-Switch-v4.0.27-Windows.msi.sig",
@@ -17607,7 +17607,7 @@
               "name": "CC-Switch-v4.0.21-macOS.dmg",
               "size": 36852461,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.21/CC-Switch-v4.0.21-macOS.dmg",
-              "download_count": 123755
+              "download_count": 123756
             },
             {
               "name": "CC-Switch-v4.0.21-macOS.tar.gz",
@@ -18239,7 +18239,7 @@
               "name": "CC-Switch-v4.0.17-Windows.msi",
               "size": 17129472,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.17/CC-Switch-v4.0.17-Windows.msi",
-              "download_count": 11765
+              "download_count": 11767
             },
             {
               "name": "CC-Switch-v4.0.17-Windows.msi.sig",
@@ -18483,7 +18483,7 @@
               "name": "CC-Switch-v4.0.15-macOS.dmg",
               "size": 34853910,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.15/CC-Switch-v4.0.15-macOS.dmg",
-              "download_count": 58000
+              "download_count": 58001
             },
             {
               "name": "CC-Switch-v4.0.15-macOS.tar.gz",
@@ -18849,7 +18849,7 @@
               "name": "CC-Switch-v4.0.12-Linux-arm64.AppImage",
               "size": 93542920,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-arm64.AppImage",
-              "download_count": 531
+              "download_count": 532
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-arm64.AppImage.sig",
@@ -19553,7 +19553,7 @@
               "name": "CC-Switch-v4.0.8-Windows.msi",
               "size": 16482304,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows.msi",
-              "download_count": 8932
+              "download_count": 8933
             },
             {
               "name": "CC-Switch-v4.0.8-Windows.msi.sig",
@@ -20675,7 +20675,7 @@
               "name": "CC-Switch-v3.20.4-macOS.dmg",
               "size": 28327165,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.4/CC-Switch-v3.20.4-macOS.dmg",
-              "download_count": 435321
+              "download_count": 435323
             },
             {
               "name": "CC-Switch-v3.20.4-macOS.tar.gz",
@@ -20723,7 +20723,7 @@
               "name": "CC-Switch-v3.20.4-Windows.msi",
               "size": 13692928,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.4/CC-Switch-v3.20.4-Windows.msi",
-              "download_count": 83808
+              "download_count": 83840
             },
             {
               "name": "CC-Switch-v3.20.4-Windows.msi.sig",
@@ -21211,7 +21211,7 @@
               "name": "CC-Switch-v3.20.0-Windows.msi",
               "size": 13508608,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.0/CC-Switch-v3.20.0-Windows.msi",
-              "download_count": 114802
+              "download_count": 114807
             },
             {
               "name": "CC-Switch-v3.20.0-Windows.msi.sig",
@@ -21333,7 +21333,7 @@
               "name": "CC-Switch-v3.19.2-Windows.msi",
               "size": 13082624,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi",
-              "download_count": 177949
+              "download_count": 177950
             },
             {
               "name": "CC-Switch-v3.19.2-Windows.msi.sig",
@@ -22005,7 +22005,7 @@
               "name": "CC-Switch-v3.16.4-Linux-x86_64.deb",
               "size": 15031356,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.16.4/CC-Switch-v3.16.4-Linux-x86_64.deb",
-              "download_count": 13569
+              "download_count": 13571
             },
             {
               "name": "CC-Switch-v3.16.4-Linux-x86_64.rpm",
@@ -22017,7 +22017,7 @@
               "name": "CC-Switch-v3.16.4-macOS.dmg",
               "size": 30978823,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.16.4/CC-Switch-v3.16.4-macOS.dmg",
-              "download_count": 153817
+              "download_count": 153818
             },
             {
               "name": "CC-Switch-v3.16.4-macOS.tar.gz",
@@ -22689,7 +22689,7 @@
               "name": "CC-Switch-v3.14.1-Windows.msi",
               "size": 11726848,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.14.1/CC-Switch-v3.14.1-Windows.msi",
-              "download_count": 527186
+              "download_count": 527187
             },
             {
               "name": "CC-Switch-v3.14.1-Windows.msi.sig",
@@ -22897,7 +22897,7 @@
               "name": "CC-Switch-v3.13.0-Windows.msi",
               "size": 11390976,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.13.0/CC-Switch-v3.13.0-Windows.msi",
-              "download_count": 154655
+              "download_count": 154656
             },
             {
               "name": "CC-Switch-v3.13.0-Windows.msi.sig",
@@ -22935,7 +22935,7 @@
               "name": "CC-Switch-v3.12.3-Linux-arm64.deb",
               "size": 9673880,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.3/CC-Switch-v3.12.3-Linux-arm64.deb",
-              "download_count": 7023
+              "download_count": 7024
             },
             {
               "name": "CC-Switch-v3.12.3-Linux-arm64.rpm",
@@ -24101,7 +24101,7 @@
               "name": "CC-Switch-v3.8.3-Windows.msi",
               "size": 5214208,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.8.3/CC-Switch-v3.8.3-Windows.msi",
-              "download_count": 10351
+              "download_count": 10352
             },
             {
               "name": "CC-Switch-v3.8.3-Windows.msi.sig",
@@ -24887,7 +24887,7 @@
               "name": "CC-Switch-v3.5.0-Linux.deb",
               "size": 3837768,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.5.0/CC-Switch-v3.5.0-Linux.deb",
-              "download_count": 355
+              "download_count": 356
             },
             {
               "name": "CC-Switch-v3.5.0-macOS.tar.gz",
@@ -24991,7 +24991,7 @@
               "name": "CC.Switch_3.4.0_amd64.deb",
               "size": 3678160,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.4.0/CC.Switch_3.4.0_amd64.deb",
-              "download_count": 473
+              "download_count": 474
             },
             {
               "name": "latest.json",
@@ -25239,7 +25239,7 @@
               "name": "CC.Switch_3.1.2_amd64.deb",
               "size": 4359860,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.1.2/CC.Switch_3.1.2_amd64.deb",
-              "download_count": 203
+              "download_count": 204
             }
           ]
         },
@@ -25380,6 +25380,80 @@
       "description": "Codex 增强插件",
       "releases": [
         {
+          "tag": "v2.9.20-beta.2",
+          "published_at": "2026-12-23T19:29:49Z",
+          "prerelease": true,
+          "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v2.9.20-beta.2",
+          "assets": [
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-linux-amd64.deb",
+              "size": 51305400,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-linux-amd64.deb",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-linux-arm64.deb",
+              "size": 49248832,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-linux-arm64.deb",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-linux-x86_64.pkg.tar.zst",
+              "size": 65181320,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-linux-x86_64.pkg.tar.zst",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-linux-x86_64.rpm",
+              "size": 51197860,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-linux-x86_64.rpm",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-macos-universal.dmg",
+              "size": 140437042,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-macos-universal.dmg",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-windows-arm64-setup.exe",
+              "size": 38196308,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-windows-arm64-setup.exe",
+              "download_count": 5
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-windows-arm64.zip",
+              "size": 60186390,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-windows-arm64.zip",
+              "download_count": 5
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-windows-x64-setup.exe",
+              "size": 43089813,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-windows-x64-setup.exe",
+              "download_count": 28
+            },
+            {
+              "name": "CodexPlusPlus-2.9.20-beta.2-windows-x64.zip",
+              "size": 63958979,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/CodexPlusPlus-2.9.20-beta.2-windows-x64.zip",
+              "download_count": 4
+            },
+            {
+              "name": "latest.json",
+              "size": 4417,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/latest.json",
+              "download_count": 2
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 1020,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.2/SHA256SUMS.txt",
+              "download_count": 2
+            }
+          ]
+        },
+        {
           "tag": "v2.9.20-beta.1",
           "published_at": "2026-12-23T15:32:19Z",
           "prerelease": true,
@@ -25389,67 +25463,67 @@
               "name": "CodexPlusPlus-2.9.20-beta.1-linux-amd64.deb",
               "size": 50496052,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-linux-amd64.deb",
-              "download_count": 3
+              "download_count": 7
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-linux-arm64.deb",
               "size": 49263100,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-linux-arm64.deb",
-              "download_count": 2
+              "download_count": 4
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-linux-x86_64.pkg.tar.zst",
               "size": 64901529,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-linux-x86_64.pkg.tar.zst",
-              "download_count": 2
+              "download_count": 4
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-linux-x86_64.rpm",
               "size": 50378770,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-linux-x86_64.rpm",
-              "download_count": 2
+              "download_count": 5
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-macos-universal.dmg",
               "size": 142875508,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-macos-universal.dmg",
-              "download_count": 3
+              "download_count": 8
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-windows-arm64-setup.exe",
               "size": 38325617,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-windows-arm64-setup.exe",
-              "download_count": 6
+              "download_count": 10
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-windows-arm64.zip",
               "size": 60218126,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-windows-arm64.zip",
-              "download_count": 3
+              "download_count": 6
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-windows-x64-setup.exe",
               "size": 43321013,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-windows-x64-setup.exe",
-              "download_count": 20
+              "download_count": 55
             },
             {
               "name": "CodexPlusPlus-2.9.20-beta.1-windows-x64.zip",
               "size": 64491684,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/CodexPlusPlus-2.9.20-beta.1-windows-x64.zip",
-              "download_count": 3
+              "download_count": 6
             },
             {
               "name": "latest.json",
               "size": 5191,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/latest.json",
-              "download_count": 1
+              "download_count": 4
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 1020,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.20-beta.1/SHA256SUMS.txt",
-              "download_count": 1
+              "download_count": 3
             }
           ]
         },
@@ -25463,67 +25537,67 @@
               "name": "CodexPlusPlus-2.9.19-linux-amd64.deb",
               "size": 50718660,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-linux-amd64.deb",
-              "download_count": 177
+              "download_count": 198
             },
             {
               "name": "CodexPlusPlus-2.9.19-linux-arm64.deb",
               "size": 48160186,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-linux-arm64.deb",
-              "download_count": 23
+              "download_count": 26
             },
             {
               "name": "CodexPlusPlus-2.9.19-linux-x86_64.pkg.tar.zst",
               "size": 64575994,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-linux-x86_64.pkg.tar.zst",
-              "download_count": 17
+              "download_count": 19
             },
             {
               "name": "CodexPlusPlus-2.9.19-linux-x86_64.rpm",
               "size": 50616774,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-linux-x86_64.rpm",
-              "download_count": 13
+              "download_count": 20
             },
             {
               "name": "CodexPlusPlus-2.9.19-macos-universal.dmg",
               "size": 140680231,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-macos-universal.dmg",
-              "download_count": 2135
+              "download_count": 2438
             },
             {
               "name": "CodexPlusPlus-2.9.19-windows-arm64-setup.exe",
               "size": 37258074,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-windows-arm64-setup.exe",
-              "download_count": 116
+              "download_count": 139
             },
             {
               "name": "CodexPlusPlus-2.9.19-windows-arm64.zip",
               "size": 59730203,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-windows-arm64.zip",
-              "download_count": 37
+              "download_count": 42
             },
             {
               "name": "CodexPlusPlus-2.9.19-windows-x64-setup.exe",
               "size": 43113768,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-windows-x64-setup.exe",
-              "download_count": 8648
+              "download_count": 10697
             },
             {
               "name": "CodexPlusPlus-2.9.19-windows-x64.zip",
               "size": 64026358,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-windows-x64.zip",
-              "download_count": 230
+              "download_count": 262
             },
             {
               "name": "latest.json",
               "size": 4259,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/latest.json",
-              "download_count": 9907
+              "download_count": 16067
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/SHA256SUMS.txt",
-              "download_count": 177
+              "download_count": 186
             }
           ]
         },
@@ -25537,67 +25611,67 @@
               "name": "CodexPlusPlus-2.9.18-linux-amd64.deb",
               "size": 50382928,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-linux-amd64.deb",
-              "download_count": 40
+              "download_count": 41
             },
             {
               "name": "CodexPlusPlus-2.9.18-linux-arm64.deb",
               "size": 49048266,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-linux-arm64.deb",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "CodexPlusPlus-2.9.18-linux-x86_64.pkg.tar.zst",
               "size": 64816557,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-linux-x86_64.pkg.tar.zst",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "CodexPlusPlus-2.9.18-linux-x86_64.rpm",
               "size": 50288296,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-linux-x86_64.rpm",
-              "download_count": 5
+              "download_count": 6
             },
             {
               "name": "CodexPlusPlus-2.9.18-macos-universal.dmg",
               "size": 139265290,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-macos-universal.dmg",
-              "download_count": 501
+              "download_count": 502
             },
             {
               "name": "CodexPlusPlus-2.9.18-windows-arm64-setup.exe",
               "size": 37921995,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-windows-arm64-setup.exe",
-              "download_count": 31
+              "download_count": 32
             },
             {
               "name": "CodexPlusPlus-2.9.18-windows-arm64.zip",
               "size": 59715157,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-windows-arm64.zip",
-              "download_count": 10
+              "download_count": 11
             },
             {
               "name": "CodexPlusPlus-2.9.18-windows-x64-setup.exe",
               "size": 42749183,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-windows-x64-setup.exe",
-              "download_count": 2049
+              "download_count": 2054
             },
             {
               "name": "CodexPlusPlus-2.9.18-windows-x64.zip",
               "size": 63501149,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/CodexPlusPlus-2.9.18-windows-x64.zip",
-              "download_count": 64
+              "download_count": 65
             },
             {
               "name": "latest.json",
               "size": 4529,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/latest.json",
-              "download_count": 1956
+              "download_count": 1957
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18/SHA256SUMS.txt",
-              "download_count": 41
+              "download_count": 43
             }
           ]
         },
@@ -25611,67 +25685,67 @@
               "name": "CodexPlusPlus-2.9.18-beta.1-linux-amd64.deb",
               "size": 50008702,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-linux-amd64.deb",
-              "download_count": 13
+              "download_count": 14
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-linux-arm64.deb",
               "size": 48385628,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-linux-arm64.deb",
-              "download_count": 2
+              "download_count": 3
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-linux-x86_64.pkg.tar.zst",
               "size": 64509460,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-linux-x86_64.pkg.tar.zst",
-              "download_count": 2
+              "download_count": 3
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-linux-x86_64.rpm",
               "size": 49915416,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-linux-x86_64.rpm",
-              "download_count": 2
+              "download_count": 3
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-macos-universal.dmg",
               "size": 139208279,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-macos-universal.dmg",
-              "download_count": 14
+              "download_count": 15
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-windows-arm64-setup.exe",
               "size": 37245798,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-windows-arm64-setup.exe",
-              "download_count": 11
+              "download_count": 12
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-windows-arm64.zip",
               "size": 59739196,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-windows-arm64.zip",
-              "download_count": 3
+              "download_count": 4
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-windows-x64-setup.exe",
               "size": 42811773,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-windows-x64-setup.exe",
-              "download_count": 106
+              "download_count": 109
             },
             {
               "name": "CodexPlusPlus-2.9.18-beta.1-windows-x64.zip",
               "size": 63620627,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/CodexPlusPlus-2.9.18-beta.1-windows-x64.zip",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "latest.json",
               "size": 3821,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/latest.json",
-              "download_count": 2
+              "download_count": 3
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 1020,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.18-beta.1/SHA256SUMS.txt",
-              "download_count": 2
+              "download_count": 3
             }
           ]
         },
@@ -25685,67 +25759,67 @@
               "name": "CodexPlusPlus-2.9.17-linux-amd64.deb",
               "size": 50096236,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-linux-amd64.deb",
-              "download_count": 169
+              "download_count": 170
             },
             {
               "name": "CodexPlusPlus-2.9.17-linux-arm64.deb",
               "size": 48251960,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-linux-arm64.deb",
-              "download_count": 27
+              "download_count": 30
             },
             {
               "name": "CodexPlusPlus-2.9.17-linux-x86_64.pkg.tar.zst",
               "size": 64538999,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-linux-x86_64.pkg.tar.zst",
-              "download_count": 20
+              "download_count": 21
             },
             {
               "name": "CodexPlusPlus-2.9.17-linux-x86_64.rpm",
               "size": 49996179,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-linux-x86_64.rpm",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "CodexPlusPlus-2.9.17-macos-universal.dmg",
               "size": 139198298,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-macos-universal.dmg",
-              "download_count": 2926
+              "download_count": 2930
             },
             {
               "name": "CodexPlusPlus-2.9.17-windows-arm64-setup.exe",
               "size": 37232388,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-arm64-setup.exe",
-              "download_count": 158
+              "download_count": 159
             },
             {
               "name": "CodexPlusPlus-2.9.17-windows-arm64.zip",
               "size": 59739713,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-arm64.zip",
-              "download_count": 45
+              "download_count": 46
             },
             {
               "name": "CodexPlusPlus-2.9.17-windows-x64-setup.exe",
               "size": 42806958,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-x64-setup.exe",
-              "download_count": 11793
+              "download_count": 11796
             },
             {
               "name": "CodexPlusPlus-2.9.17-windows-x64.zip",
               "size": 63621160,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-x64.zip",
-              "download_count": 369
+              "download_count": 370
             },
             {
               "name": "latest.json",
               "size": 6780,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/latest.json",
-              "download_count": 16413
+              "download_count": 16414
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/SHA256SUMS.txt",
-              "download_count": 190
+              "download_count": 191
             }
           ]
         },
@@ -26985,7 +27059,7 @@
               "name": "CodexPlusPlus-2.9.13-windows-x64-setup.exe",
               "size": 39598138,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.13/CodexPlusPlus-2.9.13-windows-x64-setup.exe",
-              "download_count": 50105
+              "download_count": 50106
             },
             {
               "name": "CodexPlusPlus-2.9.13-windows-x64.zip",
@@ -28151,7 +28225,7 @@
               "name": "CodexPlusPlus-2.9.12-macos-universal.dmg",
               "size": 123744614,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.12/CodexPlusPlus-2.9.12-macos-universal.dmg",
-              "download_count": 14521
+              "download_count": 14636
             },
             {
               "name": "CodexPlusPlus-2.9.12-windows-arm64-setup.exe",
@@ -28169,7 +28243,7 @@
               "name": "CodexPlusPlus-2.9.12-windows-x64-setup.exe",
               "size": 36381034,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.12/CodexPlusPlus-2.9.12-windows-x64-setup.exe",
-              "download_count": 45146
+              "download_count": 45194
             },
             {
               "name": "CodexPlusPlus-2.9.12-windows-x64.zip",
@@ -28447,7 +28521,7 @@
               "name": "CodexPlusPlus-2.9.11-macos-universal.dmg",
               "size": 123037260,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.11/CodexPlusPlus-2.9.11-macos-universal.dmg",
-              "download_count": 5516
+              "download_count": 5518
             },
             {
               "name": "CodexPlusPlus-2.9.11-windows-arm64-setup.exe",
@@ -32331,7 +32405,7 @@
               "name": "CodexPlusPlus-1.2.31-windows-x64.zip",
               "size": 19496617,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v1.2.31/CodexPlusPlus-1.2.31-windows-x64.zip",
-              "download_count": 1897
+              "download_count": 1898
             },
             {
               "name": "latest.json",
