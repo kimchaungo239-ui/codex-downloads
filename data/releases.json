@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:54:58.214Z",
+  "updated_at": "2027-01-01T23:12:37.734Z",
   "repos": [
     {
       "name": "ccx",
@@ -89,7 +89,7 @@
               "name": "CCX-Desktop-2.11.1-linux-amd64.AppImage",
               "size": 83978744,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.1/CCX-Desktop-2.11.1-linux-amd64.AppImage",
-              "download_count": 2
+              "download_count": 3
             },
             {
               "name": "CCX-Desktop-2.11.1-linux-amd64.AppImage.sha256",
@@ -113,7 +113,7 @@
               "name": "CCX-Desktop-2.11.1-windows-amd64-setup.exe",
               "size": 23145168,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.1/CCX-Desktop-2.11.1-windows-amd64-setup.exe",
-              "download_count": 10
+              "download_count": 16
             },
             {
               "name": "CCX-Desktop-2.11.1-windows-amd64-setup.exe.sha256",
@@ -185,7 +185,7 @@
               "name": "ccx-windows-amd64.exe",
               "size": 36841296,
               "download_url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.1/ccx-windows-amd64.exe",
-              "download_count": 3
+              "download_count": 4
             },
             {
               "name": "ccx-windows-amd64.exe.sha256",
@@ -12191,139 +12191,139 @@
               "name": "CC-Switch-v4.0.67-Linux-arm64.AppImage",
               "size": 105019912,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.AppImage",
-              "download_count": 909
+              "download_count": 1082
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-arm64.AppImage.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.AppImage.sig",
-              "download_count": 41
+              "download_count": 48
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-arm64.deb",
               "size": 29789632,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.deb",
-              "download_count": 863
+              "download_count": 1026
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-arm64.deb.sig",
               "size": 436,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.deb.sig",
-              "download_count": 36
+              "download_count": 44
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-arm64.rpm",
               "size": 29795692,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.rpm",
-              "download_count": 64
+              "download_count": 69
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-arm64.rpm.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.rpm.sig",
-              "download_count": 33
+              "download_count": 41
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.AppImage",
               "size": 104811000,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.AppImage",
-              "download_count": 936
+              "download_count": 1112
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.AppImage.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.AppImage.sig",
-              "download_count": 35
+              "download_count": 41
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.deb",
               "size": 27159540,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.deb",
-              "download_count": 1575
+              "download_count": 1772
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.deb.sig",
               "size": 436,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.deb.sig",
-              "download_count": 45
+              "download_count": 54
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.rpm",
               "size": 27165574,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.rpm",
-              "download_count": 91
+              "download_count": 98
             },
             {
               "name": "CC-Switch-v4.0.67-Linux-x86_64.rpm.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.rpm.sig",
-              "download_count": 29
+              "download_count": 33
             },
             {
               "name": "CC-Switch-v4.0.67-macOS.dmg",
               "size": 53446266,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-macOS.dmg",
-              "download_count": 32365
+              "download_count": 38333
             },
             {
               "name": "CC-Switch-v4.0.67-macOS.tar.gz",
               "size": 54754554,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-macOS.tar.gz",
-              "download_count": 469
+              "download_count": 489
             },
             {
               "name": "CC-Switch-v4.0.67-macOS.tar.gz.sig",
               "size": 428,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-macOS.tar.gz.sig",
-              "download_count": 33
+              "download_count": 37
             },
             {
               "name": "CC-Switch-v4.0.67-macOS.zip",
               "size": 53649120,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-macOS.zip",
-              "download_count": 295
+              "download_count": 312
             },
             {
               "name": "CC-Switch-v4.0.67-Windows-arm64-Portable.zip",
               "size": 21046956,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows-arm64-Portable.zip",
-              "download_count": 301
+              "download_count": 317
             },
             {
               "name": "CC-Switch-v4.0.67-Windows-arm64.msi",
               "size": 21032960,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows-arm64.msi",
-              "download_count": 1368
+              "download_count": 1566
             },
             {
               "name": "CC-Switch-v4.0.67-Windows-arm64.msi.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows-arm64.msi.sig",
-              "download_count": 66
+              "download_count": 70
             },
             {
               "name": "CC-Switch-v4.0.67-Windows-Portable.zip",
               "size": 21888066,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows-Portable.zip",
-              "download_count": 2638
+              "download_count": 2730
             },
             {
               "name": "CC-Switch-v4.0.67-Windows.msi",
               "size": 21729280,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows.msi",
-              "download_count": 7228
+              "download_count": 7645
             },
             {
               "name": "CC-Switch-v4.0.67-Windows.msi.sig",
               "size": 440,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows.msi.sig",
-              "download_count": 167
+              "download_count": 177
             },
             {
               "name": "latest.json",
               "size": 6026,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/latest.json",
-              "download_count": 15528
+              "download_count": 16424
             }
           ]
         },
@@ -12385,7 +12385,7 @@
               "name": "CC-Switch-v4.0.66-Linux-x86_64.deb",
               "size": 27038904,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Linux-x86_64.deb",
-              "download_count": 1243
+              "download_count": 1244
             },
             {
               "name": "CC-Switch-v4.0.66-Linux-x86_64.deb.sig",
@@ -12397,7 +12397,7 @@
               "name": "CC-Switch-v4.0.66-Linux-x86_64.rpm",
               "size": 27044250,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Linux-x86_64.rpm",
-              "download_count": 97
+              "download_count": 98
             },
             {
               "name": "CC-Switch-v4.0.66-Linux-x86_64.rpm.sig",
@@ -12409,7 +12409,7 @@
               "name": "CC-Switch-v4.0.66-macOS.dmg",
               "size": 53245083,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-macOS.dmg",
-              "download_count": 19732
+              "download_count": 19736
             },
             {
               "name": "CC-Switch-v4.0.66-macOS.tar.gz",
@@ -12433,19 +12433,19 @@
               "name": "CC-Switch-v4.0.66-Windows-arm64-Portable.zip",
               "size": 21001078,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Windows-arm64-Portable.zip",
-              "download_count": 339
+              "download_count": 345
             },
             {
               "name": "CC-Switch-v4.0.66-Windows-arm64.msi",
               "size": 20983808,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Windows-arm64.msi",
-              "download_count": 1038
+              "download_count": 1040
             },
             {
               "name": "CC-Switch-v4.0.66-Windows-arm64.msi.sig",
               "size": 444,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Windows-arm64.msi.sig",
-              "download_count": 63
+              "download_count": 65
             },
             {
               "name": "CC-Switch-v4.0.66-Windows-Portable.zip",
@@ -12457,7 +12457,7 @@
               "name": "CC-Switch-v4.0.66-Windows.msi",
               "size": 21655552,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Windows.msi",
-              "download_count": 6971
+              "download_count": 6980
             },
             {
               "name": "CC-Switch-v4.0.66-Windows.msi.sig",
@@ -12555,7 +12555,7 @@
               "name": "CC-Switch-v4.0.65-macOS.dmg",
               "size": 52801039,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.dmg",
-              "download_count": 66596
+              "download_count": 66600
             },
             {
               "name": "CC-Switch-v4.0.65-macOS.tar.gz",
@@ -12603,7 +12603,7 @@
               "name": "CC-Switch-v4.0.65-Windows.msi",
               "size": 21446656,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows.msi",
-              "download_count": 20352
+              "download_count": 20353
             },
             {
               "name": "CC-Switch-v4.0.65-Windows.msi.sig",
@@ -12701,7 +12701,7 @@
               "name": "CC-Switch-v4.0.64-macOS.dmg",
               "size": 52080445,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-macOS.dmg",
-              "download_count": 45048
+              "download_count": 45050
             },
             {
               "name": "CC-Switch-v4.0.64-macOS.tar.gz",
@@ -12743,13 +12743,13 @@
               "name": "CC-Switch-v4.0.64-Windows-Portable.zip",
               "size": 21385253,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Windows-Portable.zip",
-              "download_count": 4382
+              "download_count": 4385
             },
             {
               "name": "CC-Switch-v4.0.64-Windows.msi",
               "size": 21237760,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Windows.msi",
-              "download_count": 11697
+              "download_count": 11701
             },
             {
               "name": "CC-Switch-v4.0.64-Windows.msi.sig",
@@ -12847,7 +12847,7 @@
               "name": "CC-Switch-v4.0.63-macOS.dmg",
               "size": 46264413,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-macOS.dmg",
-              "download_count": 31665
+              "download_count": 31666
             },
             {
               "name": "CC-Switch-v4.0.63-macOS.tar.gz",
@@ -12993,7 +12993,7 @@
               "name": "CC-Switch-v4.0.62-macOS.dmg",
               "size": 46143862,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-macOS.dmg",
-              "download_count": 28754
+              "download_count": 28758
             },
             {
               "name": "CC-Switch-v4.0.62-macOS.tar.gz",
@@ -13041,7 +13041,7 @@
               "name": "CC-Switch-v4.0.62-Windows.msi",
               "size": 23072768,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Windows.msi",
-              "download_count": 8071
+              "download_count": 8076
             },
             {
               "name": "CC-Switch-v4.0.62-Windows.msi.sig",
@@ -13115,7 +13115,7 @@
               "name": "CC-Switch-v4.0.61-Linux-x86_64.deb",
               "size": 23895766,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb",
-              "download_count": 2820
+              "download_count": 2822
             },
             {
               "name": "CC-Switch-v4.0.61-Linux-x86_64.deb.sig",
@@ -13181,7 +13181,7 @@
               "name": "CC-Switch-v4.0.61-Windows-Portable.zip",
               "size": 23862504,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows-Portable.zip",
-              "download_count": 6616
+              "download_count": 6617
             },
             {
               "name": "CC-Switch-v4.0.61-Windows.msi",
@@ -13285,7 +13285,7 @@
               "name": "CC-Switch-v4.0.60-macOS.dmg",
               "size": 47365672,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.dmg",
-              "download_count": 65972
+              "download_count": 65973
             },
             {
               "name": "CC-Switch-v4.0.60-macOS.tar.gz",
@@ -13303,13 +13303,13 @@
               "name": "CC-Switch-v4.0.60-macOS.zip",
               "size": 47444740,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.zip",
-              "download_count": 751
+              "download_count": 753
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
               "size": 22543248,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
-              "download_count": 1153
+              "download_count": 1154
             },
             {
               "name": "CC-Switch-v4.0.60-Windows-arm64.msi",
@@ -13327,7 +13327,7 @@
               "name": "CC-Switch-v4.0.60-Windows-Portable.zip",
               "size": 23724175,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-Portable.zip",
-              "download_count": 6787
+              "download_count": 6788
             },
             {
               "name": "CC-Switch-v4.0.60-Windows.msi",
@@ -13359,7 +13359,7 @@
               "name": "CC-Switch-v4.0.59-Linux-arm64.AppImage",
               "size": 98929160,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-arm64.AppImage",
-              "download_count": 1764
+              "download_count": 1765
             },
             {
               "name": "CC-Switch-v4.0.59-Linux-arm64.AppImage.sig",
@@ -13431,13 +13431,13 @@
               "name": "CC-Switch-v4.0.59-macOS.dmg",
               "size": 47199468,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.dmg",
-              "download_count": 66730
+              "download_count": 66731
             },
             {
               "name": "CC-Switch-v4.0.59-macOS.tar.gz",
               "size": 48555219,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.tar.gz",
-              "download_count": 1431
+              "download_count": 1432
             },
             {
               "name": "CC-Switch-v4.0.59-macOS.tar.gz.sig",
@@ -13449,7 +13449,7 @@
               "name": "CC-Switch-v4.0.59-macOS.zip",
               "size": 47295517,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.zip",
-              "download_count": 592
+              "download_count": 593
             },
             {
               "name": "CC-Switch-v4.0.59-Windows-arm64-Portable.zip",
@@ -13461,7 +13461,7 @@
               "name": "CC-Switch-v4.0.59-Windows-arm64.msi",
               "size": 22478848,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows-arm64.msi",
-              "download_count": 3179
+              "download_count": 3182
             },
             {
               "name": "CC-Switch-v4.0.59-Windows-arm64.msi.sig",
@@ -13479,7 +13479,7 @@
               "name": "CC-Switch-v4.0.59-Windows.msi",
               "size": 23453696,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows.msi",
-              "download_count": 24022
+              "download_count": 24034
             },
             {
               "name": "CC-Switch-v4.0.59-Windows.msi.sig",
@@ -13541,7 +13541,7 @@
               "name": "CC-Switch-v4.0.58-Linux-x86_64.AppImage",
               "size": 101849592,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Linux-x86_64.AppImage",
-              "download_count": 702
+              "download_count": 703
             },
             {
               "name": "CC-Switch-v4.0.58-Linux-x86_64.AppImage.sig",
@@ -13577,13 +13577,13 @@
               "name": "CC-Switch-v4.0.58-macOS.dmg",
               "size": 47165010,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.dmg",
-              "download_count": 31085
+              "download_count": 31086
             },
             {
               "name": "CC-Switch-v4.0.58-macOS.tar.gz",
               "size": 48509739,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.tar.gz",
-              "download_count": 681
+              "download_count": 682
             },
             {
               "name": "CC-Switch-v4.0.58-macOS.tar.gz.sig",
@@ -13595,7 +13595,7 @@
               "name": "CC-Switch-v4.0.58-macOS.zip",
               "size": 47251099,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-macOS.zip",
-              "download_count": 276
+              "download_count": 277
             },
             {
               "name": "CC-Switch-v4.0.58-Windows-arm64-Portable.zip",
@@ -13625,7 +13625,7 @@
               "name": "CC-Switch-v4.0.58-Windows.msi",
               "size": 23465984,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.58/CC-Switch-v4.0.58-Windows.msi",
-              "download_count": 8724
+              "download_count": 8725
             },
             {
               "name": "CC-Switch-v4.0.58-Windows.msi.sig",
@@ -13723,13 +13723,13 @@
               "name": "CC-Switch-v4.0.57-macOS.dmg",
               "size": 46897893,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.57/CC-Switch-v4.0.57-macOS.dmg",
-              "download_count": 34645
+              "download_count": 34646
             },
             {
               "name": "CC-Switch-v4.0.57-macOS.tar.gz",
               "size": 48235272,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.57/CC-Switch-v4.0.57-macOS.tar.gz",
-              "download_count": 988
+              "download_count": 989
             },
             {
               "name": "CC-Switch-v4.0.57-macOS.tar.gz.sig",
@@ -13741,7 +13741,7 @@
               "name": "CC-Switch-v4.0.57-macOS.zip",
               "size": 46980782,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.57/CC-Switch-v4.0.57-macOS.zip",
-              "download_count": 427
+              "download_count": 428
             },
             {
               "name": "CC-Switch-v4.0.57-Windows-arm64-Portable.zip",
@@ -13809,7 +13809,7 @@
               "name": "CC-Switch-v4.0.56-Linux-arm64.deb",
               "size": 22464844,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.deb",
-              "download_count": 1444
+              "download_count": 1445
             },
             {
               "name": "CC-Switch-v4.0.56-Linux-arm64.deb.sig",
@@ -13857,7 +13857,7 @@
               "name": "CC-Switch-v4.0.56-Linux-x86_64.rpm",
               "size": 23461488,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.rpm",
-              "download_count": 174
+              "download_count": 175
             },
             {
               "name": "CC-Switch-v4.0.56-Linux-x86_64.rpm.sig",
@@ -13869,13 +13869,13 @@
               "name": "CC-Switch-v4.0.56-macOS.dmg",
               "size": 46751804,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.dmg",
-              "download_count": 66033
+              "download_count": 66034
             },
             {
               "name": "CC-Switch-v4.0.56-macOS.tar.gz",
               "size": 48081152,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.tar.gz",
-              "download_count": 1895
+              "download_count": 1896
             },
             {
               "name": "CC-Switch-v4.0.56-macOS.tar.gz.sig",
@@ -13887,7 +13887,7 @@
               "name": "CC-Switch-v4.0.56-macOS.zip",
               "size": 46820665,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.zip",
-              "download_count": 729
+              "download_count": 730
             },
             {
               "name": "CC-Switch-v4.0.56-Windows-arm64-Portable.zip",
@@ -14015,13 +14015,13 @@
               "name": "CC-Switch-v4.0.55-macOS.dmg",
               "size": 46189911,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.dmg",
-              "download_count": 39858
+              "download_count": 39859
             },
             {
               "name": "CC-Switch-v4.0.55-macOS.tar.gz",
               "size": 47513348,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.tar.gz",
-              "download_count": 1187
+              "download_count": 1188
             },
             {
               "name": "CC-Switch-v4.0.55-macOS.tar.gz.sig",
@@ -14033,7 +14033,7 @@
               "name": "CC-Switch-v4.0.55-macOS.zip",
               "size": 46278036,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.zip",
-              "download_count": 453
+              "download_count": 454
             },
             {
               "name": "CC-Switch-v4.0.55-Windows-arm64-Portable.zip",
@@ -14161,13 +14161,13 @@
               "name": "CC-Switch-v4.0.54-macOS.dmg",
               "size": 46172021,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.54/CC-Switch-v4.0.54-macOS.dmg",
-              "download_count": 34467
+              "download_count": 34468
             },
             {
               "name": "CC-Switch-v4.0.54-macOS.tar.gz",
               "size": 47487859,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.54/CC-Switch-v4.0.54-macOS.tar.gz",
-              "download_count": 1244
+              "download_count": 1245
             },
             {
               "name": "CC-Switch-v4.0.54-macOS.tar.gz.sig",
@@ -14179,7 +14179,7 @@
               "name": "CC-Switch-v4.0.54-macOS.zip",
               "size": 46249385,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.54/CC-Switch-v4.0.54-macOS.zip",
-              "download_count": 423
+              "download_count": 424
             },
             {
               "name": "CC-Switch-v4.0.54-Windows-arm64-Portable.zip",
@@ -14307,13 +14307,13 @@
               "name": "CC-Switch-v4.0.53-macOS.dmg",
               "size": 46096611,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.dmg",
-              "download_count": 30732
+              "download_count": 30733
             },
             {
               "name": "CC-Switch-v4.0.53-macOS.tar.gz",
               "size": 47400925,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.tar.gz",
-              "download_count": 654
+              "download_count": 655
             },
             {
               "name": "CC-Switch-v4.0.53-macOS.tar.gz.sig",
@@ -14325,7 +14325,7 @@
               "name": "CC-Switch-v4.0.53-macOS.zip",
               "size": 46168688,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.zip",
-              "download_count": 305
+              "download_count": 306
             },
             {
               "name": "CC-Switch-v4.0.53-Windows-arm64-Portable.zip",
@@ -14453,13 +14453,13 @@
               "name": "CC-Switch-v4.0.52-macOS.dmg",
               "size": 45693535,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.dmg",
-              "download_count": 71789
+              "download_count": 71790
             },
             {
               "name": "CC-Switch-v4.0.52-macOS.tar.gz",
               "size": 47000085,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.tar.gz",
-              "download_count": 1650
+              "download_count": 1651
             },
             {
               "name": "CC-Switch-v4.0.52-macOS.tar.gz.sig",
@@ -14471,7 +14471,7 @@
               "name": "CC-Switch-v4.0.52-macOS.zip",
               "size": 45779636,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.zip",
-              "download_count": 681
+              "download_count": 682
             },
             {
               "name": "CC-Switch-v4.0.52-Windows-arm64-Portable.zip",
@@ -14495,13 +14495,13 @@
               "name": "CC-Switch-v4.0.52-Windows-Portable.zip",
               "size": 22819023,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-Portable.zip",
-              "download_count": 6521
+              "download_count": 6522
             },
             {
               "name": "CC-Switch-v4.0.52-Windows.msi",
               "size": 22691840,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows.msi",
-              "download_count": 24163
+              "download_count": 24169
             },
             {
               "name": "CC-Switch-v4.0.52-Windows.msi.sig",
@@ -14599,13 +14599,13 @@
               "name": "CC-Switch-v4.0.51-macOS.dmg",
               "size": 45597961,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.51/CC-Switch-v4.0.51-macOS.dmg",
-              "download_count": 57773
+              "download_count": 57774
             },
             {
               "name": "CC-Switch-v4.0.51-macOS.tar.gz",
               "size": 46901926,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.51/CC-Switch-v4.0.51-macOS.tar.gz",
-              "download_count": 1357
+              "download_count": 1358
             },
             {
               "name": "CC-Switch-v4.0.51-macOS.tar.gz.sig",
@@ -14617,7 +14617,7 @@
               "name": "CC-Switch-v4.0.51-macOS.zip",
               "size": 45681366,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.51/CC-Switch-v4.0.51-macOS.zip",
-              "download_count": 613
+              "download_count": 614
             },
             {
               "name": "CC-Switch-v4.0.51-Windows-arm64-Portable.zip",
@@ -14745,13 +14745,13 @@
               "name": "CC-Switch-v4.0.50-macOS.dmg",
               "size": 45278721,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-macOS.dmg",
-              "download_count": 35313
+              "download_count": 35314
             },
             {
               "name": "CC-Switch-v4.0.50-macOS.tar.gz",
               "size": 46544441,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-macOS.tar.gz",
-              "download_count": 871
+              "download_count": 872
             },
             {
               "name": "CC-Switch-v4.0.50-macOS.tar.gz.sig",
@@ -14763,7 +14763,7 @@
               "name": "CC-Switch-v4.0.50-macOS.zip",
               "size": 45345208,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-macOS.zip",
-              "download_count": 600
+              "download_count": 601
             },
             {
               "name": "CC-Switch-v4.0.50-Windows-arm64-Portable.zip",
@@ -15037,7 +15037,7 @@
               "name": "CC-Switch-v4.0.48-macOS.dmg",
               "size": 45267095,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.48/CC-Switch-v4.0.48-macOS.dmg",
-              "download_count": 60774
+              "download_count": 60789
             },
             {
               "name": "CC-Switch-v4.0.48-macOS.tar.gz",
@@ -15085,7 +15085,7 @@
               "name": "CC-Switch-v4.0.48-Windows.msi",
               "size": 22417408,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.48/CC-Switch-v4.0.48-Windows.msi",
-              "download_count": 15367
+              "download_count": 15369
             },
             {
               "name": "CC-Switch-v4.0.48-Windows.msi.sig",
@@ -15475,7 +15475,7 @@
               "name": "CC-Switch-v4.0.45-macOS.dmg",
               "size": 44275625,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.45/CC-Switch-v4.0.45-macOS.dmg",
-              "download_count": 42401
+              "download_count": 42402
             },
             {
               "name": "CC-Switch-v4.0.45-macOS.tar.gz",
@@ -15549,7 +15549,7 @@
               "name": "CC-Switch-v4.0.44-Linux-arm64.AppImage",
               "size": 97688072,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-arm64.AppImage",
-              "download_count": 464
+              "download_count": 465
             },
             {
               "name": "CC-Switch-v4.0.44-Linux-arm64.AppImage.sig",
@@ -15573,7 +15573,7 @@
               "name": "CC-Switch-v4.0.44-Linux-arm64.rpm",
               "size": 21091360,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-arm64.rpm",
-              "download_count": 151
+              "download_count": 152
             },
             {
               "name": "CC-Switch-v4.0.44-Linux-arm64.rpm.sig",
@@ -15585,7 +15585,7 @@
               "name": "CC-Switch-v4.0.44-Linux-x86_64.AppImage",
               "size": 100555256,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-x86_64.AppImage",
-              "download_count": 428
+              "download_count": 429
             },
             {
               "name": "CC-Switch-v4.0.44-Linux-x86_64.AppImage.sig",
@@ -15609,7 +15609,7 @@
               "name": "CC-Switch-v4.0.44-Linux-x86_64.rpm",
               "size": 22054461,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-x86_64.rpm",
-              "download_count": 200
+              "download_count": 201
             },
             {
               "name": "CC-Switch-v4.0.44-Linux-x86_64.rpm.sig",
@@ -15621,13 +15621,13 @@
               "name": "CC-Switch-v4.0.44-macOS.dmg",
               "size": 43916889,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-macOS.dmg",
-              "download_count": 62510
+              "download_count": 62511
             },
             {
               "name": "CC-Switch-v4.0.44-macOS.tar.gz",
               "size": 45154345,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-macOS.tar.gz",
-              "download_count": 970
+              "download_count": 971
             },
             {
               "name": "CC-Switch-v4.0.44-macOS.tar.gz.sig",
@@ -15639,19 +15639,19 @@
               "name": "CC-Switch-v4.0.44-macOS.zip",
               "size": 43996395,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-macOS.zip",
-              "download_count": 537
+              "download_count": 538
             },
             {
               "name": "CC-Switch-v4.0.44-Windows-arm64-Portable.zip",
               "size": 20718000,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Windows-arm64-Portable.zip",
-              "download_count": 608
+              "download_count": 609
             },
             {
               "name": "CC-Switch-v4.0.44-Windows-arm64.msi",
               "size": 20803584,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Windows-arm64.msi",
-              "download_count": 1520
+              "download_count": 1521
             },
             {
               "name": "CC-Switch-v4.0.44-Windows-arm64.msi.sig",
@@ -15663,13 +15663,13 @@
               "name": "CC-Switch-v4.0.44-Windows-Portable.zip",
               "size": 21779535,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Windows-Portable.zip",
-              "download_count": 4035
+              "download_count": 4036
             },
             {
               "name": "CC-Switch-v4.0.44-Windows.msi",
               "size": 21692416,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Windows.msi",
-              "download_count": 11705
+              "download_count": 11706
             },
             {
               "name": "CC-Switch-v4.0.44-Windows.msi.sig",
@@ -15877,7 +15877,7 @@
               "name": "CC-Switch-v4.0.42-Linux-x86_64.AppImage",
               "size": 100186616,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.42/CC-Switch-v4.0.42-Linux-x86_64.AppImage",
-              "download_count": 421
+              "download_count": 422
             },
             {
               "name": "CC-Switch-v4.0.42-Linux-x86_64.AppImage.sig",
@@ -16205,7 +16205,7 @@
               "name": "CC-Switch-v4.0.40-macOS.dmg",
               "size": 42259852,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.40/CC-Switch-v4.0.40-macOS.dmg",
-              "download_count": 63777
+              "download_count": 63778
             },
             {
               "name": "CC-Switch-v4.0.40-macOS.tar.gz",
@@ -16253,7 +16253,7 @@
               "name": "CC-Switch-v4.0.40-Windows.msi",
               "size": 20897792,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.40/CC-Switch-v4.0.40-Windows.msi",
-              "download_count": 15057
+              "download_count": 15058
             },
             {
               "name": "CC-Switch-v4.0.40-Windows.msi.sig",
@@ -18151,7 +18151,7 @@
               "name": "CC-Switch-v4.0.27-Windows.msi",
               "size": 19726336,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.27/CC-Switch-v4.0.27-Windows.msi",
-              "download_count": 12212
+              "download_count": 12214
             },
             {
               "name": "CC-Switch-v4.0.27-Windows.msi.sig",
@@ -18979,7 +18979,7 @@
               "name": "CC-Switch-v4.0.21-macOS.dmg",
               "size": 36852461,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.21/CC-Switch-v4.0.21-macOS.dmg",
-              "download_count": 123781
+              "download_count": 123782
             },
             {
               "name": "CC-Switch-v4.0.21-macOS.tar.gz",
@@ -19593,7 +19593,7 @@
               "name": "CC-Switch-v4.0.17-Windows-arm64.msi",
               "size": 16113664,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.17/CC-Switch-v4.0.17-Windows-arm64.msi",
-              "download_count": 1669
+              "download_count": 1671
             },
             {
               "name": "CC-Switch-v4.0.17-Windows-arm64.msi.sig",
@@ -19611,7 +19611,7 @@
               "name": "CC-Switch-v4.0.17-Windows.msi",
               "size": 17129472,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.17/CC-Switch-v4.0.17-Windows.msi",
-              "download_count": 11828
+              "download_count": 11830
             },
             {
               "name": "CC-Switch-v4.0.17-Windows.msi.sig",
@@ -19855,7 +19855,7 @@
               "name": "CC-Switch-v4.0.15-macOS.dmg",
               "size": 34853910,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.15/CC-Switch-v4.0.15-macOS.dmg",
-              "download_count": 58021
+              "download_count": 58022
             },
             {
               "name": "CC-Switch-v4.0.15-macOS.tar.gz",
@@ -20221,7 +20221,7 @@
               "name": "CC-Switch-v4.0.12-Linux-arm64.AppImage",
               "size": 93542920,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-arm64.AppImage",
-              "download_count": 532
+              "download_count": 534
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-arm64.AppImage.sig",
@@ -20233,7 +20233,7 @@
               "name": "CC-Switch-v4.0.12-Linux-arm64.deb",
               "size": 16516386,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-arm64.deb",
-              "download_count": 447
+              "download_count": 449
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-arm64.deb.sig",
@@ -20245,7 +20245,7 @@
               "name": "CC-Switch-v4.0.12-Linux-arm64.rpm",
               "size": 16516986,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-arm64.rpm",
-              "download_count": 81
+              "download_count": 83
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-arm64.rpm.sig",
@@ -20257,7 +20257,7 @@
               "name": "CC-Switch-v4.0.12-Linux-x86_64.AppImage",
               "size": 96045560,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-x86_64.AppImage",
-              "download_count": 527
+              "download_count": 529
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-x86_64.AppImage.sig",
@@ -20269,7 +20269,7 @@
               "name": "CC-Switch-v4.0.12-Linux-x86_64.deb",
               "size": 17254510,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-x86_64.deb",
-              "download_count": 2461
+              "download_count": 2463
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-x86_64.deb.sig",
@@ -20281,7 +20281,7 @@
               "name": "CC-Switch-v4.0.12-Linux-x86_64.rpm",
               "size": 17254661,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Linux-x86_64.rpm",
-              "download_count": 164
+              "download_count": 166
             },
             {
               "name": "CC-Switch-v4.0.12-Linux-x86_64.rpm.sig",
@@ -20293,13 +20293,13 @@
               "name": "CC-Switch-v4.0.12-macOS.dmg",
               "size": 34884864,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-macOS.dmg",
-              "download_count": 42558
+              "download_count": 42560
             },
             {
               "name": "CC-Switch-v4.0.12-macOS.tar.gz",
               "size": 35823689,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-macOS.tar.gz",
-              "download_count": 1790
+              "download_count": 1792
             },
             {
               "name": "CC-Switch-v4.0.12-macOS.tar.gz.sig",
@@ -20311,7 +20311,7 @@
               "name": "CC-Switch-v4.0.12-macOS.zip",
               "size": 34912010,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-macOS.zip",
-              "download_count": 408
+              "download_count": 410
             },
             {
               "name": "CC-Switch-v4.0.12-Windows-arm64-Portable.zip",
@@ -20335,13 +20335,13 @@
               "name": "CC-Switch-v4.0.12-Windows-Portable.zip",
               "size": 16995667,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Windows-Portable.zip",
-              "download_count": 3905
+              "download_count": 3908
             },
             {
               "name": "CC-Switch-v4.0.12-Windows.msi",
               "size": 16805888,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.12/CC-Switch-v4.0.12-Windows.msi",
-              "download_count": 14320
+              "download_count": 14330
             },
             {
               "name": "CC-Switch-v4.0.12-Windows.msi.sig",
@@ -20779,7 +20779,7 @@
               "name": "CC-Switch-v4.0.9-Windows.msi",
               "size": 16576512,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.9/CC-Switch-v4.0.9-Windows.msi",
-              "download_count": 12377
+              "download_count": 12382
             },
             {
               "name": "CC-Switch-v4.0.9-Windows.msi.sig",
@@ -20907,7 +20907,7 @@
               "name": "CC-Switch-v4.0.8-Windows-arm64.msi",
               "size": 15519744,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows-arm64.msi",
-              "download_count": 1523
+              "download_count": 1524
             },
             {
               "name": "CC-Switch-v4.0.8-Windows-arm64.msi.sig",
@@ -21425,7 +21425,7 @@
               "name": "CC-Switch-v4.0.4-Linux-x86_64.deb",
               "size": 16730920,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.4/CC-Switch-v4.0.4-Linux-x86_64.deb",
-              "download_count": 2820
+              "download_count": 2824
             },
             {
               "name": "CC-Switch-v4.0.4-Linux-x86_64.rpm",
@@ -22047,7 +22047,7 @@
               "name": "CC-Switch-v3.20.4-macOS.dmg",
               "size": 28327165,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.4/CC-Switch-v3.20.4-macOS.dmg",
-              "download_count": 435358
+              "download_count": 435360
             },
             {
               "name": "CC-Switch-v3.20.4-macOS.tar.gz",
@@ -22089,13 +22089,13 @@
               "name": "CC-Switch-v3.20.4-Windows-Portable.zip",
               "size": 13750343,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.4/CC-Switch-v3.20.4-Windows-Portable.zip",
-              "download_count": 16851
+              "download_count": 16853
             },
             {
               "name": "CC-Switch-v3.20.4-Windows.msi",
               "size": 13692928,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.4/CC-Switch-v3.20.4-Windows.msi",
-              "download_count": 84076
+              "download_count": 84077
             },
             {
               "name": "CC-Switch-v3.20.4-Windows.msi.sig",
@@ -22199,7 +22199,7 @@
               "name": "CC-Switch-v3.20.3-Windows-arm64.msi",
               "size": 12877824,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.20.3/CC-Switch-v3.20.3-Windows-arm64.msi",
-              "download_count": 11506
+              "download_count": 11507
             },
             {
               "name": "CC-Switch-v3.20.3-Windows-arm64.msi.sig",
@@ -22705,7 +22705,7 @@
               "name": "CC-Switch-v3.19.2-Windows.msi",
               "size": 13082624,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi",
-              "download_count": 178183
+              "download_count": 178184
             },
             {
               "name": "CC-Switch-v3.19.2-Windows.msi.sig",
@@ -22731,7 +22731,7 @@
               "name": "CC-Switch-v3.19.1-Linux-arm64.AppImage",
               "size": 89389576,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.19.1/CC-Switch-v3.19.1-Linux-arm64.AppImage",
-              "download_count": 1780
+              "download_count": 1781
             },
             {
               "name": "CC-Switch-v3.19.1-Linux-arm64.AppImage.sig",
@@ -22865,7 +22865,7 @@
               "name": "CC-Switch-v3.19.0-Linux-arm64.deb",
               "size": 12552544,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.19.0/CC-Switch-v3.19.0-Linux-arm64.deb",
-              "download_count": 838
+              "download_count": 839
             },
             {
               "name": "CC-Switch-v3.19.0-Linux-arm64.rpm",
@@ -22901,7 +22901,7 @@
               "name": "CC-Switch-v3.19.0-macOS.dmg",
               "size": 27007248,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.19.0/CC-Switch-v3.19.0-macOS.dmg",
-              "download_count": 49905
+              "download_count": 49906
             },
             {
               "name": "CC-Switch-v3.19.0-macOS.tar.gz",
@@ -23097,7 +23097,7 @@
               "name": "CC-Switch-v3.17.0-Linux-arm64.AppImage",
               "size": 89025032,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.17.0/CC-Switch-v3.17.0-Linux-arm64.AppImage",
-              "download_count": 8126
+              "download_count": 8130
             },
             {
               "name": "CC-Switch-v3.17.0-Linux-arm64.AppImage.sig",
@@ -23181,7 +23181,7 @@
               "name": "CC-Switch-v3.17.0-Windows-arm64.msi.sig",
               "size": 424,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.17.0/CC-Switch-v3.17.0-Windows-arm64.msi.sig",
-              "download_count": 2803
+              "download_count": 2807
             },
             {
               "name": "CC-Switch-v3.17.0-Windows-Portable.zip",
@@ -23743,7 +23743,7 @@
               "name": "CC-Switch-v3.16.1-Windows-Portable.zip",
               "size": 13375135,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.16.1/CC-Switch-v3.16.1-Windows-Portable.zip",
-              "download_count": 59397
+              "download_count": 59398
             },
             {
               "name": "CC-Switch-v3.16.1-Windows.msi",
@@ -23957,7 +23957,7 @@
               "name": "CC-Switch-v3.15.0-Windows.msi",
               "size": 12877824,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.15.0/CC-Switch-v3.15.0-Windows.msi",
-              "download_count": 469425
+              "download_count": 469432
             },
             {
               "name": "CC-Switch-v3.15.0-Windows.msi.sig",
@@ -24031,7 +24031,7 @@
               "name": "CC-Switch-v3.14.1-macOS.dmg",
               "size": 24515295,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.14.1/CC-Switch-v3.14.1-macOS.dmg",
-              "download_count": 281388
+              "download_count": 281389
             },
             {
               "name": "CC-Switch-v3.14.1-macOS.tar.gz",
@@ -24061,7 +24061,7 @@
               "name": "CC-Switch-v3.14.1-Windows.msi",
               "size": 11726848,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.14.1/CC-Switch-v3.14.1-Windows.msi",
-              "download_count": 527436
+              "download_count": 527439
             },
             {
               "name": "CC-Switch-v3.14.1-Windows.msi.sig",
@@ -24239,7 +24239,7 @@
               "name": "CC-Switch-v3.13.0-macOS.dmg",
               "size": 23925995,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.13.0/CC-Switch-v3.13.0-macOS.dmg",
-              "download_count": 69719
+              "download_count": 69721
             },
             {
               "name": "CC-Switch-v3.13.0-macOS.tar.gz",
@@ -24269,7 +24269,7 @@
               "name": "CC-Switch-v3.13.0-Windows.msi",
               "size": 11390976,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.13.0/CC-Switch-v3.13.0-Windows.msi",
-              "download_count": 154749
+              "download_count": 154750
             },
             {
               "name": "CC-Switch-v3.13.0-Windows.msi.sig",
@@ -24307,7 +24307,7 @@
               "name": "CC-Switch-v3.12.3-Linux-arm64.deb",
               "size": 9673880,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.3/CC-Switch-v3.12.3-Linux-arm64.deb",
-              "download_count": 7025
+              "download_count": 7026
             },
             {
               "name": "CC-Switch-v3.12.3-Linux-arm64.rpm",
@@ -24349,7 +24349,7 @@
               "name": "CC-Switch-v3.12.3-macOS.tar.gz",
               "size": 21275509,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.3/CC-Switch-v3.12.3-macOS.tar.gz",
-              "download_count": 71179
+              "download_count": 71180
             },
             {
               "name": "CC-Switch-v3.12.3-macOS.tar.gz.sig",
@@ -24423,7 +24423,7 @@
               "name": "CC-Switch-v3.12.2-Linux-x86_64.AppImage",
               "size": 88828408,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.2/CC-Switch-v3.12.2-Linux-x86_64.AppImage",
-              "download_count": 1419
+              "download_count": 1420
             },
             {
               "name": "CC-Switch-v3.12.2-Linux-x86_64.AppImage.sig",
@@ -24447,7 +24447,7 @@
               "name": "CC-Switch-v3.12.2-macOS.tar.gz",
               "size": 20561766,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.2/CC-Switch-v3.12.2-macOS.tar.gz",
-              "download_count": 9608
+              "download_count": 9609
             },
             {
               "name": "CC-Switch-v3.12.2-macOS.tar.gz.sig",
@@ -24661,13 +24661,13 @@
               "name": "CC-Switch-v3.12.0-Windows-Portable.zip",
               "size": 9072752,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.0/CC-Switch-v3.12.0-Windows-Portable.zip",
-              "download_count": 2906
+              "download_count": 2907
             },
             {
               "name": "CC-Switch-v3.12.0-Windows.msi",
               "size": 9400320,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.12.0/CC-Switch-v3.12.0-Windows.msi",
-              "download_count": 19089
+              "download_count": 19090
             },
             {
               "name": "CC-Switch-v3.12.0-Windows.msi.sig",
@@ -24717,7 +24717,7 @@
               "name": "CC-Switch-v3.11.1-Linux-x86_64.AppImage",
               "size": 88463864,
               "download_url": "https://github.com/farion1231/cc-switch/releases/download/v3.11.1/CC-Switch-v3.11.1-Linux-x86_64.AppImage",
-              "download_count": 1822
+              "download_count": 1823
             },
             {
               "name": "CC-Switch-v3.11.1-Linux-x86_64.AppImage.sig",
@@ -26752,6 +26752,154 @@
       "description": "Codex 增强插件",
       "releases": [
         {
+          "tag": "v2.9.33",
+          "published_at": "2027-01-01T21:34:16Z",
+          "prerelease": false,
+          "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v2.9.33",
+          "assets": [
+            {
+              "name": "CodexPlusPlus-2.9.33-linux-amd64.deb",
+              "size": 52906064,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-linux-amd64.deb",
+              "download_count": 20
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-linux-arm64.deb",
+              "size": 51257570,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-linux-arm64.deb",
+              "download_count": 6
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-linux-x86_64.pkg.tar.zst",
+              "size": 67344504,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-linux-x86_64.pkg.tar.zst",
+              "download_count": 6
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-linux-x86_64.rpm",
+              "size": 52817074,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-linux-x86_64.rpm",
+              "download_count": 6
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-macos-universal.dmg",
+              "size": 148660450,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-macos-universal.dmg",
+              "download_count": 143
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-windows-arm64-setup.exe",
+              "size": 40184070,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-windows-arm64-setup.exe",
+              "download_count": 8
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-windows-arm64.zip",
+              "size": 63277647,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-windows-arm64.zip",
+              "download_count": 5
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-windows-x64-setup.exe",
+              "size": 44686147,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-windows-x64-setup.exe",
+              "download_count": 1582
+            },
+            {
+              "name": "CodexPlusPlus-2.9.33-windows-x64.zip",
+              "size": 66224475,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/CodexPlusPlus-2.9.33-windows-x64.zip",
+              "download_count": 9
+            },
+            {
+              "name": "latest.json",
+              "size": 3920,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/latest.json",
+              "download_count": 1669
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 957,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.33/SHA256SUMS.txt",
+              "download_count": 5
+            }
+          ]
+        },
+        {
+          "tag": "v2.9.32",
+          "published_at": "2027-01-01T20:44:07Z",
+          "prerelease": false,
+          "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v2.9.32",
+          "assets": [
+            {
+              "name": "CodexPlusPlus-2.9.32-linux-amd64.deb",
+              "size": 52916908,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-linux-amd64.deb",
+              "download_count": 16
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-linux-arm64.deb",
+              "size": 50538942,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-linux-arm64.deb",
+              "download_count": 3
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-linux-x86_64.pkg.tar.zst",
+              "size": 67249018,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-linux-x86_64.pkg.tar.zst",
+              "download_count": 3
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-linux-x86_64.rpm",
+              "size": 52787549,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-linux-x86_64.rpm",
+              "download_count": 3
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-macos-universal.dmg",
+              "size": 148668936,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-macos-universal.dmg",
+              "download_count": 89
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-windows-arm64-setup.exe",
+              "size": 40193847,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-windows-arm64-setup.exe",
+              "download_count": 6
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-windows-arm64.zip",
+              "size": 63267464,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-windows-arm64.zip",
+              "download_count": 4
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-windows-x64-setup.exe",
+              "size": 44670279,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-windows-x64-setup.exe",
+              "download_count": 834
+            },
+            {
+              "name": "CodexPlusPlus-2.9.32-windows-x64.zip",
+              "size": 66233319,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/CodexPlusPlus-2.9.32-windows-x64.zip",
+              "download_count": 6
+            },
+            {
+              "name": "latest.json",
+              "size": 4395,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/latest.json",
+              "download_count": 835
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 957,
+              "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.32/SHA256SUMS.txt",
+              "download_count": 3
+            }
+          ]
+        },
+        {
           "tag": "v2.9.31",
           "published_at": "2027-01-01T10:44:18Z",
           "prerelease": false,
@@ -26761,67 +26909,67 @@
               "name": "CodexPlusPlus-2.9.31-linux-amd64.deb",
               "size": 52901860,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-linux-amd64.deb",
-              "download_count": 182
+              "download_count": 212
             },
             {
               "name": "CodexPlusPlus-2.9.31-linux-arm64.deb",
               "size": 51551208,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-linux-arm64.deb",
-              "download_count": 36
+              "download_count": 37
             },
             {
               "name": "CodexPlusPlus-2.9.31-linux-x86_64.pkg.tar.zst",
               "size": 67350698,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-linux-x86_64.pkg.tar.zst",
-              "download_count": 33
+              "download_count": 35
             },
             {
               "name": "CodexPlusPlus-2.9.31-linux-x86_64.rpm",
               "size": 52783831,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-linux-x86_64.rpm",
-              "download_count": 33
+              "download_count": 34
             },
             {
               "name": "CodexPlusPlus-2.9.31-macos-universal.dmg",
               "size": 148553303,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-macos-universal.dmg",
-              "download_count": 1642
+              "download_count": 1827
             },
             {
               "name": "CodexPlusPlus-2.9.31-windows-arm64-setup.exe",
               "size": 40518027,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-windows-arm64-setup.exe",
-              "download_count": 88
+              "download_count": 92
             },
             {
               "name": "CodexPlusPlus-2.9.31-windows-arm64.zip",
               "size": 63895059,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-windows-arm64.zip",
-              "download_count": 31
+              "download_count": 33
             },
             {
               "name": "CodexPlusPlus-2.9.31-windows-x64-setup.exe",
               "size": 45286634,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-windows-x64-setup.exe",
-              "download_count": 7952
+              "download_count": 9078
             },
             {
               "name": "CodexPlusPlus-2.9.31-windows-x64.zip",
               "size": 67205090,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/CodexPlusPlus-2.9.31-windows-x64.zip",
-              "download_count": 156
+              "download_count": 176
             },
             {
               "name": "latest.json",
               "size": 3971,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/latest.json",
-              "download_count": 9139
+              "download_count": 12219
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.31/SHA256SUMS.txt",
-              "download_count": 113
+              "download_count": 119
             }
           ]
         },
@@ -26835,67 +26983,67 @@
               "name": "CodexPlusPlus-2.9.30-linux-amd64.deb",
               "size": 53254410,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-linux-amd64.deb",
-              "download_count": 68
+              "download_count": 69
             },
             {
               "name": "CodexPlusPlus-2.9.30-linux-arm64.deb",
               "size": 51538058,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-linux-arm64.deb",
-              "download_count": 16
+              "download_count": 17
             },
             {
               "name": "CodexPlusPlus-2.9.30-linux-x86_64.pkg.tar.zst",
               "size": 67688010,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-linux-x86_64.pkg.tar.zst",
-              "download_count": 9
+              "download_count": 10
             },
             {
               "name": "CodexPlusPlus-2.9.30-linux-x86_64.rpm",
               "size": 53103872,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-linux-x86_64.rpm",
-              "download_count": 18
+              "download_count": 19
             },
             {
               "name": "CodexPlusPlus-2.9.30-macos-universal.dmg",
               "size": 148538021,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-macos-universal.dmg",
-              "download_count": 734
+              "download_count": 738
             },
             {
               "name": "CodexPlusPlus-2.9.30-windows-arm64-setup.exe",
               "size": 40479415,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-windows-arm64-setup.exe",
-              "download_count": 51
+              "download_count": 52
             },
             {
               "name": "CodexPlusPlus-2.9.30-windows-arm64.zip",
               "size": 63846732,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-windows-arm64.zip",
-              "download_count": 19
+              "download_count": 20
             },
             {
               "name": "CodexPlusPlus-2.9.30-windows-x64-setup.exe",
               "size": 45270956,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-windows-x64-setup.exe",
-              "download_count": 4233
+              "download_count": 4244
             },
             {
               "name": "CodexPlusPlus-2.9.30-windows-x64.zip",
               "size": 67182989,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/CodexPlusPlus-2.9.30-windows-x64.zip",
-              "download_count": 129
+              "download_count": 131
             },
             {
               "name": "latest.json",
               "size": 3676,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/latest.json",
-              "download_count": 3956
+              "download_count": 3957
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.30/SHA256SUMS.txt",
-              "download_count": 61
+              "download_count": 62
             }
           ]
         },
@@ -26909,67 +27057,67 @@
               "name": "CodexPlusPlus-2.9.29-linux-amd64.deb",
               "size": 53250730,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-linux-amd64.deb",
-              "download_count": 139
+              "download_count": 140
             },
             {
               "name": "CodexPlusPlus-2.9.29-linux-arm64.deb",
               "size": 51474158,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-linux-arm64.deb",
-              "download_count": 23
+              "download_count": 24
             },
             {
               "name": "CodexPlusPlus-2.9.29-linux-x86_64.pkg.tar.zst",
               "size": 67689174,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-linux-x86_64.pkg.tar.zst",
-              "download_count": 26
+              "download_count": 27
             },
             {
               "name": "CodexPlusPlus-2.9.29-linux-x86_64.rpm",
               "size": 53087482,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-linux-x86_64.rpm",
-              "download_count": 28
+              "download_count": 29
             },
             {
               "name": "CodexPlusPlus-2.9.29-macos-universal.dmg",
               "size": 148575974,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-macos-universal.dmg",
-              "download_count": 1559
+              "download_count": 1561
             },
             {
               "name": "CodexPlusPlus-2.9.29-windows-arm64-setup.exe",
               "size": 40477176,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-windows-arm64-setup.exe",
-              "download_count": 56
+              "download_count": 57
             },
             {
               "name": "CodexPlusPlus-2.9.29-windows-arm64.zip",
               "size": 63845506,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-windows-arm64.zip",
-              "download_count": 24
+              "download_count": 25
             },
             {
               "name": "CodexPlusPlus-2.9.29-windows-x64-setup.exe",
               "size": 45260592,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-windows-x64-setup.exe",
-              "download_count": 8332
+              "download_count": 8337
             },
             {
               "name": "CodexPlusPlus-2.9.29-windows-x64.zip",
               "size": 67190755,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/CodexPlusPlus-2.9.29-windows-x64.zip",
-              "download_count": 160
+              "download_count": 161
             },
             {
               "name": "latest.json",
               "size": 4539,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/latest.json",
-              "download_count": 11941
+              "download_count": 11942
             },
             {
               "name": "SHA256SUMS.txt",
               "size": 957,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.29/SHA256SUMS.txt",
-              "download_count": 73
+              "download_count": 74
             }
           ]
         },
@@ -27025,7 +27173,7 @@
               "name": "CodexPlusPlus-2.9.28-windows-x64-setup.exe",
               "size": 44602881,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.28/CodexPlusPlus-2.9.28-windows-x64-setup.exe",
-              "download_count": 10931
+              "download_count": 10936
             },
             {
               "name": "CodexPlusPlus-2.9.28-windows-x64.zip",
@@ -27353,7 +27501,7 @@
               "name": "CodexPlusPlus-2.9.23-linux-amd64.deb",
               "size": 53187494,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.23/CodexPlusPlus-2.9.23-linux-amd64.deb",
-              "download_count": 106
+              "download_count": 107
             },
             {
               "name": "CodexPlusPlus-2.9.23-linux-arm64.deb",
@@ -29615,7 +29763,7 @@
               "name": "CodexPlusPlus-2.9.13-windows-x64-setup.exe",
               "size": 39598138,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.13/CodexPlusPlus-2.9.13-windows-x64-setup.exe",
-              "download_count": 50147
+              "download_count": 50148
             },
             {
               "name": "CodexPlusPlus-2.9.13-windows-x64.zip",
@@ -30781,7 +30929,7 @@
               "name": "CodexPlusPlus-2.9.12-macos-universal.dmg",
               "size": 123744614,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.12/CodexPlusPlus-2.9.12-macos-universal.dmg",
-              "download_count": 16465
+              "download_count": 16466
             },
             {
               "name": "CodexPlusPlus-2.9.12-windows-arm64-setup.exe",
@@ -33681,7 +33829,7 @@
               "name": "CodexPlusPlus-1.2.56-macos-arm64.dmg",
               "size": 37585062,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v1.2.56/CodexPlusPlus-1.2.56-macos-arm64.dmg",
-              "download_count": 17560
+              "download_count": 17567
             },
             {
               "name": "CodexPlusPlus-1.2.56-macos-arm64.zip",
@@ -36409,7 +36557,7 @@
               "name": "CodexPlusPlus.zip",
               "size": 975699,
               "download_url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v1.0.5.1/CodexPlusPlus.zip",
-              "download_count": 1362
+              "download_count": 1363
             }
           ]
         },
